@@ -1,0 +1,98 @@
+/* ============================================================
+   RESPONSIVE — адаптив под все экраны
+   ============================================================ */
+
+@media (max-width: 1100px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sens-slider {
+    width: min(180px, 26vw);
+  }
+}
+
+@media (max-width: 860px) {
+  .nav-links {
+    display: none;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .nav-burger {
+    display: flex;
+  }
+
+  .grid-3 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-stats {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+  }
+
+  .sens-row {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .sens-slider {
+    width: 100%;
+    order: 3;
+  }
+
+  .section {
+    padding: 72px var(--gutter);
+  }
+}
+
+@media (max-width: 560px) {
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .toast-stack {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .preset-bar-row {
+    grid-template-columns: 80px 1fr 36px;
+    font-size: 0.66rem;
+  }
+
+  .section {
+    padding: 56px var(--gutter);
+  }
+}

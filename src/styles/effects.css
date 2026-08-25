@@ -1,0 +1,279 @@
+/* ============================================================
+   EFFECTS — анимации, фон, курсор, reveal, marquee
+   ============================================================ */
+
+/* ================= АМБИЕНТНЫЙ ФОН ================= */
+
+.ambient {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-bg);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ambient-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.5;
+  animation: orb-float 18s ease-in-out infinite alternate;
+}
+
+.orb-fire {
+  width: 55vmax;
+  height: 55vmax;
+  top: -22vmax;
+  right: -14vmax;
+  background: radial-gradient(circle at center, rgba(249, 115, 22, 0.35), rgba(249, 115, 22, 0.05) 55%, transparent 72%);
+}
+
+.orb-royal {
+  width: 50vmax;
+  height: 50vmax;
+  bottom: -24vmax;
+  left: -16vmax;
+  background: radial-gradient(circle at center, rgba(139, 92, 246, 0.28), rgba(139, 92, 246, 0.04) 55%, transparent 72%);
+  animation-delay: -6s;
+}
+
+.orb-ice {
+  width: 34vmax;
+  height: 34vmax;
+  top: 30%;
+  left: 40%;
+  background: radial-gradient(circle at center, rgba(34, 211, 238, 0.18), rgba(34, 211, 238, 0.03) 55%, transparent 72%);
+  animation-delay: -12s;
+}
+
+/* Сетка */
+.ambient-grid {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 90% 70% at 50% 20%, #000 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 90% 70% at 50% 20%, #000 30%, transparent 75%);
+}
+
+/* Шум */
+.ambient-noise {
+  position: absolute;
+  inset: 0;
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");
+}
+
+/* ================= КАСТОМНЫЙ КУРСОР ================= */
+
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: var(--z-cursor);
+  will-change: transform;
+}
+
+.cursor-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--fire-400);
+  box-shadow: 0 0 12px rgba(249, 115, 22, 0.9);
+  transition: opacity var(--dur-fast) var(--ease-smooth);
+}
+
+.cursor-ring {
+  width: 38px;
+  height: 38px;
+  border: 1.5px solid rgba(249, 115, 22, 0.55);
+  transition: width var(--dur-base) var(--ease-spring), height var(--dur-base) var(--ease-spring),
+    border-color var(--dur-base) var(--ease-smooth), opacity var(--dur-fast) var(--ease-smooth);
+}
+
+.cursor-ring.is-hovering {
+  width: 64px;
+  height: 64px;
+  border-color: rgba(255, 179, 64, 0.9);
+  background: rgba(249, 115, 22, 0.08);
+}
+
+.cursor-ring.is-pressed {
+  width: 28px;
+  height: 28px;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .cursor-dot,
+  .cursor-ring {
+    display: none;
+  }
+}
+
+/* ================= SCROLL PROGRESS ================= */
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  transform-origin: left;
+  transform: scaleX(0);
+  background: var(--grad-fire);
+  z-index: calc(var(--z-nav) + 1);
+  box-shadow: 0 0 14px rgba(249, 115, 22, 0.7);
+  will-change: transform;
+}
+
+/* ================= REVEAL (появление при скролле) ================= */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity 0.9s var(--ease-out-expo), transform 0.9s var(--ease-out-expo);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.reveal-left {
+  transform: translateX(-48px);
+}
+
+.reveal-right {
+  transform: translateX(48px);
+}
+
+.reveal-zoom {
+  transform: scale(0.86);
+}
+
+.reveal-blur {
+  transform: translateY(24px);
+  filter: blur(10px);
+  transition: opacity 0.9s var(--ease-out-expo), transform 0.9s var(--ease-out-expo), filter 0.9s var(--ease-out-expo);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+
+/* ================= FLOAT (парящие элементы) ================= */
+
+.float-slow {
+  animation: float-y 7s ease-in-out infinite;
+}
+
+.float-med {
+  animation: float-y 5s ease-in-out infinite;
+}
+
+.float-fast {
+  animation: float-y 3.4s ease-in-out infinite;
+}
+
+/* ================= MARQUEE ================= */
+
+.marquee {
+  overflow: hidden;
+  position: relative;
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+
+.marquee-track {
+  display: flex;
+  gap: 14px;
+  width: max-content;
+  animation: marquee-scroll 32s linear infinite;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 22px;
+  border-radius: var(--r-full);
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid var(--line);
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-mid);
+  white-space: nowrap;
+}
+
+.marquee-item .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--fire-500);
+  box-shadow: 0 0 10px var(--fire-500);
+}
+
+/* ================= TILT (3D наклон) ================= */
+
+.tilt-wrap {
+  perspective: 1100px;
+}
+
+.tilt-card {
+  transform-style: preserve-3d;
+  transition: transform 0.18s var(--ease-smooth);
+  will-change: transform;
+}
+
+.tilt-inner {
+  transform: translateZ(var(--tilt-z, 40px));
+  transform-style: preserve-3d;
+}
+
+/* ================= GLOW PULSE ================= */
+
+.glow-pulse {
+  animation: glow-pulse 2.6s ease-in-out infinite;
+}
+
+/* ================= GRADIENT BLOB (за кнопками) ================= */
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  pointer-events: none;
+}
+
+/* ================= SPARKLE ================= */
+
+.sparkle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 10px 2px rgba(255, 196, 130, 0.8);
+  animation: sparkle-pop 2.4s ease-in-out infinite;
+}
+
+/* ================= SHAKE ================= */
+
+.shake {
+  animation: shake 0.5s var(--ease-smooth);
+}
+
+/* ================= NUMERIC COUNTER ================= */
+
+.counter-glow {
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 30px rgba(249, 115, 22, 0.45);
+}

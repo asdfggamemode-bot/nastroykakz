@@ -1,0 +1,11 @@
+# Зависимости
+node_modules/
+
+# Билд
+dist/
+
+# Кэши и системные файлы
+.vite/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,2585 @@
+/* ============================================================
+   GEN/SNIPPETS — сгенерировано scripts/gen-css.mjs
+   Библиотека готовых CSS-рецептов (design system reference)
+   Все классы имеют префикс .recipe- и не конфликтуют с ядром
+   ============================================================ */
+
+/* ---- Кнопки (recipe-btn) ---- */
+.recipe-btn-fire-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(24, 94%, 85%), hsl(24, 94%, 55%) 55%, hsl(24, 94%, 38%));
+  color: hsl(24, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(24, 94%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-fire-sm:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(24, 94%, 50% / 0.85); }
+.recipe-btn-fire-sm:active { transform: scale(0.96); }
+
+.recipe-btn-fire-outline-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: hsl(24, 94%, 55% / 0.08); border: 1px solid hsl(24, 94%, 55% / 0.45); color: hsl(24, 94%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-fire-outline-sm:hover { background: hsl(24, 94%, 55% / 0.18); border-color: hsl(24, 94%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-fire-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(24, 94%, 85%), hsl(24, 94%, 55%) 55%, hsl(24, 94%, 38%));
+  color: hsl(24, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(24, 94%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-fire-md:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(24, 94%, 50% / 0.85); }
+.recipe-btn-fire-md:active { transform: scale(0.96); }
+
+.recipe-btn-fire-outline-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: hsl(24, 94%, 55% / 0.08); border: 1px solid hsl(24, 94%, 55% / 0.45); color: hsl(24, 94%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-fire-outline-md:hover { background: hsl(24, 94%, 55% / 0.18); border-color: hsl(24, 94%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-fire-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(24, 94%, 85%), hsl(24, 94%, 55%) 55%, hsl(24, 94%, 38%));
+  color: hsl(24, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(24, 94%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-fire-lg:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(24, 94%, 50% / 0.85); }
+.recipe-btn-fire-lg:active { transform: scale(0.96); }
+
+.recipe-btn-fire-outline-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: hsl(24, 94%, 55% / 0.08); border: 1px solid hsl(24, 94%, 55% / 0.45); color: hsl(24, 94%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-fire-outline-lg:hover { background: hsl(24, 94%, 55% / 0.18); border-color: hsl(24, 94%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-ice-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(189, 94%, 85%), hsl(189, 94%, 55%) 55%, hsl(189, 94%, 38%));
+  color: hsl(189, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(189, 94%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-ice-sm:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(189, 94%, 50% / 0.85); }
+.recipe-btn-ice-sm:active { transform: scale(0.96); }
+
+.recipe-btn-ice-outline-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: hsl(189, 94%, 55% / 0.08); border: 1px solid hsl(189, 94%, 55% / 0.45); color: hsl(189, 94%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-ice-outline-sm:hover { background: hsl(189, 94%, 55% / 0.18); border-color: hsl(189, 94%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-ice-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(189, 94%, 85%), hsl(189, 94%, 55%) 55%, hsl(189, 94%, 38%));
+  color: hsl(189, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(189, 94%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-ice-md:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(189, 94%, 50% / 0.85); }
+.recipe-btn-ice-md:active { transform: scale(0.96); }
+
+.recipe-btn-ice-outline-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: hsl(189, 94%, 55% / 0.08); border: 1px solid hsl(189, 94%, 55% / 0.45); color: hsl(189, 94%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-ice-outline-md:hover { background: hsl(189, 94%, 55% / 0.18); border-color: hsl(189, 94%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-ice-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(189, 94%, 85%), hsl(189, 94%, 55%) 55%, hsl(189, 94%, 38%));
+  color: hsl(189, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(189, 94%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-ice-lg:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(189, 94%, 50% / 0.85); }
+.recipe-btn-ice-lg:active { transform: scale(0.96); }
+
+.recipe-btn-ice-outline-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: hsl(189, 94%, 55% / 0.08); border: 1px solid hsl(189, 94%, 55% / 0.45); color: hsl(189, 94%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-ice-outline-lg:hover { background: hsl(189, 94%, 55% / 0.18); border-color: hsl(189, 94%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-venom-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(84, 81%, 85%), hsl(84, 81%, 55%) 55%, hsl(84, 81%, 38%));
+  color: hsl(84, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(84, 81%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-venom-sm:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(84, 81%, 50% / 0.85); }
+.recipe-btn-venom-sm:active { transform: scale(0.96); }
+
+.recipe-btn-venom-outline-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: hsl(84, 81%, 55% / 0.08); border: 1px solid hsl(84, 81%, 55% / 0.45); color: hsl(84, 81%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-venom-outline-sm:hover { background: hsl(84, 81%, 55% / 0.18); border-color: hsl(84, 81%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-venom-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(84, 81%, 85%), hsl(84, 81%, 55%) 55%, hsl(84, 81%, 38%));
+  color: hsl(84, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(84, 81%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-venom-md:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(84, 81%, 50% / 0.85); }
+.recipe-btn-venom-md:active { transform: scale(0.96); }
+
+.recipe-btn-venom-outline-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: hsl(84, 81%, 55% / 0.08); border: 1px solid hsl(84, 81%, 55% / 0.45); color: hsl(84, 81%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-venom-outline-md:hover { background: hsl(84, 81%, 55% / 0.18); border-color: hsl(84, 81%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-venom-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(84, 81%, 85%), hsl(84, 81%, 55%) 55%, hsl(84, 81%, 38%));
+  color: hsl(84, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(84, 81%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-venom-lg:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(84, 81%, 50% / 0.85); }
+.recipe-btn-venom-lg:active { transform: scale(0.96); }
+
+.recipe-btn-venom-outline-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: hsl(84, 81%, 55% / 0.08); border: 1px solid hsl(84, 81%, 55% / 0.45); color: hsl(84, 81%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-venom-outline-lg:hover { background: hsl(84, 81%, 55% / 0.18); border-color: hsl(84, 81%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-royal-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(262, 83%, 85%), hsl(262, 83%, 55%) 55%, hsl(262, 83%, 38%));
+  color: hsl(262, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(262, 83%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-royal-sm:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(262, 83%, 50% / 0.85); }
+.recipe-btn-royal-sm:active { transform: scale(0.96); }
+
+.recipe-btn-royal-outline-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: hsl(262, 83%, 55% / 0.08); border: 1px solid hsl(262, 83%, 55% / 0.45); color: hsl(262, 83%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-royal-outline-sm:hover { background: hsl(262, 83%, 55% / 0.18); border-color: hsl(262, 83%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-royal-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(262, 83%, 85%), hsl(262, 83%, 55%) 55%, hsl(262, 83%, 38%));
+  color: hsl(262, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(262, 83%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-royal-md:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(262, 83%, 50% / 0.85); }
+.recipe-btn-royal-md:active { transform: scale(0.96); }
+
+.recipe-btn-royal-outline-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: hsl(262, 83%, 55% / 0.08); border: 1px solid hsl(262, 83%, 55% / 0.45); color: hsl(262, 83%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-royal-outline-md:hover { background: hsl(262, 83%, 55% / 0.18); border-color: hsl(262, 83%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-royal-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(262, 83%, 85%), hsl(262, 83%, 55%) 55%, hsl(262, 83%, 38%));
+  color: hsl(262, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(262, 83%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-royal-lg:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(262, 83%, 50% / 0.85); }
+.recipe-btn-royal-lg:active { transform: scale(0.96); }
+
+.recipe-btn-royal-outline-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: hsl(262, 83%, 55% / 0.08); border: 1px solid hsl(262, 83%, 55% / 0.45); color: hsl(262, 83%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-royal-outline-lg:hover { background: hsl(262, 83%, 55% / 0.18); border-color: hsl(262, 83%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-crimson-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(350, 89%, 85%), hsl(350, 89%, 55%) 55%, hsl(350, 89%, 38%));
+  color: hsl(350, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(350, 89%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-crimson-sm:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(350, 89%, 50% / 0.85); }
+.recipe-btn-crimson-sm:active { transform: scale(0.96); }
+
+.recipe-btn-crimson-outline-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: hsl(350, 89%, 55% / 0.08); border: 1px solid hsl(350, 89%, 55% / 0.45); color: hsl(350, 89%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-crimson-outline-sm:hover { background: hsl(350, 89%, 55% / 0.18); border-color: hsl(350, 89%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-crimson-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(350, 89%, 85%), hsl(350, 89%, 55%) 55%, hsl(350, 89%, 38%));
+  color: hsl(350, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(350, 89%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-crimson-md:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(350, 89%, 50% / 0.85); }
+.recipe-btn-crimson-md:active { transform: scale(0.96); }
+
+.recipe-btn-crimson-outline-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: hsl(350, 89%, 55% / 0.08); border: 1px solid hsl(350, 89%, 55% / 0.45); color: hsl(350, 89%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-crimson-outline-md:hover { background: hsl(350, 89%, 55% / 0.18); border-color: hsl(350, 89%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-crimson-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(350, 89%, 85%), hsl(350, 89%, 55%) 55%, hsl(350, 89%, 38%));
+  color: hsl(350, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(350, 89%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-crimson-lg:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(350, 89%, 50% / 0.85); }
+.recipe-btn-crimson-lg:active { transform: scale(0.96); }
+
+.recipe-btn-crimson-outline-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: hsl(350, 89%, 55% / 0.08); border: 1px solid hsl(350, 89%, 55% / 0.45); color: hsl(350, 89%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-crimson-outline-lg:hover { background: hsl(350, 89%, 55% / 0.18); border-color: hsl(350, 89%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-gold-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(45, 93%, 85%), hsl(45, 93%, 55%) 55%, hsl(45, 93%, 38%));
+  color: hsl(45, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(45, 93%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-gold-sm:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(45, 93%, 50% / 0.85); }
+.recipe-btn-gold-sm:active { transform: scale(0.96); }
+
+.recipe-btn-gold-outline-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: hsl(45, 93%, 55% / 0.08); border: 1px solid hsl(45, 93%, 55% / 0.45); color: hsl(45, 93%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-gold-outline-sm:hover { background: hsl(45, 93%, 55% / 0.18); border-color: hsl(45, 93%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-gold-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(45, 93%, 85%), hsl(45, 93%, 55%) 55%, hsl(45, 93%, 38%));
+  color: hsl(45, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(45, 93%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-gold-md:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(45, 93%, 50% / 0.85); }
+.recipe-btn-gold-md:active { transform: scale(0.96); }
+
+.recipe-btn-gold-outline-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: hsl(45, 93%, 55% / 0.08); border: 1px solid hsl(45, 93%, 55% / 0.45); color: hsl(45, 93%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-gold-outline-md:hover { background: hsl(45, 93%, 55% / 0.18); border-color: hsl(45, 93%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-gold-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(45, 93%, 85%), hsl(45, 93%, 55%) 55%, hsl(45, 93%, 38%));
+  color: hsl(45, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(45, 93%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-gold-lg:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(45, 93%, 50% / 0.85); }
+.recipe-btn-gold-lg:active { transform: scale(0.96); }
+
+.recipe-btn-gold-outline-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: hsl(45, 93%, 55% / 0.08); border: 1px solid hsl(45, 93%, 55% / 0.45); color: hsl(45, 93%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-gold-outline-lg:hover { background: hsl(45, 93%, 55% / 0.18); border-color: hsl(45, 93%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-sky-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(199, 89%, 85%), hsl(199, 89%, 55%) 55%, hsl(199, 89%, 38%));
+  color: hsl(199, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(199, 89%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-sky-sm:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(199, 89%, 50% / 0.85); }
+.recipe-btn-sky-sm:active { transform: scale(0.96); }
+
+.recipe-btn-sky-outline-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: hsl(199, 89%, 55% / 0.08); border: 1px solid hsl(199, 89%, 55% / 0.45); color: hsl(199, 89%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-sky-outline-sm:hover { background: hsl(199, 89%, 55% / 0.18); border-color: hsl(199, 89%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-sky-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(199, 89%, 85%), hsl(199, 89%, 55%) 55%, hsl(199, 89%, 38%));
+  color: hsl(199, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(199, 89%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-sky-md:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(199, 89%, 50% / 0.85); }
+.recipe-btn-sky-md:active { transform: scale(0.96); }
+
+.recipe-btn-sky-outline-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: hsl(199, 89%, 55% / 0.08); border: 1px solid hsl(199, 89%, 55% / 0.45); color: hsl(199, 89%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-sky-outline-md:hover { background: hsl(199, 89%, 55% / 0.18); border-color: hsl(199, 89%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-sky-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(199, 89%, 85%), hsl(199, 89%, 55%) 55%, hsl(199, 89%, 38%));
+  color: hsl(199, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(199, 89%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-sky-lg:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(199, 89%, 50% / 0.85); }
+.recipe-btn-sky-lg:active { transform: scale(0.96); }
+
+.recipe-btn-sky-outline-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: hsl(199, 89%, 55% / 0.08); border: 1px solid hsl(199, 89%, 55% / 0.45); color: hsl(199, 89%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-sky-outline-lg:hover { background: hsl(199, 89%, 55% / 0.18); border-color: hsl(199, 89%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-rose-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(345, 85%, 85%), hsl(345, 85%, 55%) 55%, hsl(345, 85%, 38%));
+  color: hsl(345, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(345, 85%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-rose-sm:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(345, 85%, 50% / 0.85); }
+.recipe-btn-rose-sm:active { transform: scale(0.96); }
+
+.recipe-btn-rose-outline-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: hsl(345, 85%, 55% / 0.08); border: 1px solid hsl(345, 85%, 55% / 0.45); color: hsl(345, 85%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-rose-outline-sm:hover { background: hsl(345, 85%, 55% / 0.18); border-color: hsl(345, 85%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-rose-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(345, 85%, 85%), hsl(345, 85%, 55%) 55%, hsl(345, 85%, 38%));
+  color: hsl(345, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(345, 85%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-rose-md:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(345, 85%, 50% / 0.85); }
+.recipe-btn-rose-md:active { transform: scale(0.96); }
+
+.recipe-btn-rose-outline-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: hsl(345, 85%, 55% / 0.08); border: 1px solid hsl(345, 85%, 55% / 0.45); color: hsl(345, 85%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-rose-outline-md:hover { background: hsl(345, 85%, 55% / 0.18); border-color: hsl(345, 85%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-rose-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(345, 85%, 85%), hsl(345, 85%, 55%) 55%, hsl(345, 85%, 38%));
+  color: hsl(345, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(345, 85%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-rose-lg:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(345, 85%, 50% / 0.85); }
+.recipe-btn-rose-lg:active { transform: scale(0.96); }
+
+.recipe-btn-rose-outline-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: hsl(345, 85%, 55% / 0.08); border: 1px solid hsl(345, 85%, 55% / 0.45); color: hsl(345, 85%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-rose-outline-lg:hover { background: hsl(345, 85%, 55% / 0.18); border-color: hsl(345, 85%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-amber-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(38, 92%, 85%), hsl(38, 92%, 55%) 55%, hsl(38, 92%, 38%));
+  color: hsl(38, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(38, 92%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-amber-sm:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(38, 92%, 50% / 0.85); }
+.recipe-btn-amber-sm:active { transform: scale(0.96); }
+
+.recipe-btn-amber-outline-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: hsl(38, 92%, 55% / 0.08); border: 1px solid hsl(38, 92%, 55% / 0.45); color: hsl(38, 92%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-amber-outline-sm:hover { background: hsl(38, 92%, 55% / 0.18); border-color: hsl(38, 92%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-amber-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(38, 92%, 85%), hsl(38, 92%, 55%) 55%, hsl(38, 92%, 38%));
+  color: hsl(38, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(38, 92%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-amber-md:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(38, 92%, 50% / 0.85); }
+.recipe-btn-amber-md:active { transform: scale(0.96); }
+
+.recipe-btn-amber-outline-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: hsl(38, 92%, 55% / 0.08); border: 1px solid hsl(38, 92%, 55% / 0.45); color: hsl(38, 92%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-amber-outline-md:hover { background: hsl(38, 92%, 55% / 0.18); border-color: hsl(38, 92%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-amber-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(38, 92%, 85%), hsl(38, 92%, 55%) 55%, hsl(38, 92%, 38%));
+  color: hsl(38, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(38, 92%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-amber-lg:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(38, 92%, 50% / 0.85); }
+.recipe-btn-amber-lg:active { transform: scale(0.96); }
+
+.recipe-btn-amber-outline-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: hsl(38, 92%, 55% / 0.08); border: 1px solid hsl(38, 92%, 55% / 0.45); color: hsl(38, 92%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-amber-outline-lg:hover { background: hsl(38, 92%, 55% / 0.18); border-color: hsl(38, 92%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-indigo-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(239, 84%, 85%), hsl(239, 84%, 55%) 55%, hsl(239, 84%, 38%));
+  color: hsl(239, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(239, 84%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-indigo-sm:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(239, 84%, 50% / 0.85); }
+.recipe-btn-indigo-sm:active { transform: scale(0.96); }
+
+.recipe-btn-indigo-outline-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: hsl(239, 84%, 55% / 0.08); border: 1px solid hsl(239, 84%, 55% / 0.45); color: hsl(239, 84%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-indigo-outline-sm:hover { background: hsl(239, 84%, 55% / 0.18); border-color: hsl(239, 84%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-indigo-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(239, 84%, 85%), hsl(239, 84%, 55%) 55%, hsl(239, 84%, 38%));
+  color: hsl(239, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(239, 84%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-indigo-md:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(239, 84%, 50% / 0.85); }
+.recipe-btn-indigo-md:active { transform: scale(0.96); }
+
+.recipe-btn-indigo-outline-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: hsl(239, 84%, 55% / 0.08); border: 1px solid hsl(239, 84%, 55% / 0.45); color: hsl(239, 84%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-indigo-outline-md:hover { background: hsl(239, 84%, 55% / 0.18); border-color: hsl(239, 84%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-indigo-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(239, 84%, 85%), hsl(239, 84%, 55%) 55%, hsl(239, 84%, 38%));
+  color: hsl(239, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(239, 84%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-indigo-lg:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(239, 84%, 50% / 0.85); }
+.recipe-btn-indigo-lg:active { transform: scale(0.96); }
+
+.recipe-btn-indigo-outline-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: hsl(239, 84%, 55% / 0.08); border: 1px solid hsl(239, 84%, 55% / 0.45); color: hsl(239, 84%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-indigo-outline-lg:hover { background: hsl(239, 84%, 55% / 0.18); border-color: hsl(239, 84%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-emerald-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(160, 84%, 85%), hsl(160, 84%, 55%) 55%, hsl(160, 84%, 38%));
+  color: hsl(160, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(160, 84%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-emerald-sm:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(160, 84%, 50% / 0.85); }
+.recipe-btn-emerald-sm:active { transform: scale(0.96); }
+
+.recipe-btn-emerald-outline-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: hsl(160, 84%, 55% / 0.08); border: 1px solid hsl(160, 84%, 55% / 0.45); color: hsl(160, 84%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-emerald-outline-sm:hover { background: hsl(160, 84%, 55% / 0.18); border-color: hsl(160, 84%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-emerald-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(160, 84%, 85%), hsl(160, 84%, 55%) 55%, hsl(160, 84%, 38%));
+  color: hsl(160, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(160, 84%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-emerald-md:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(160, 84%, 50% / 0.85); }
+.recipe-btn-emerald-md:active { transform: scale(0.96); }
+
+.recipe-btn-emerald-outline-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: hsl(160, 84%, 55% / 0.08); border: 1px solid hsl(160, 84%, 55% / 0.45); color: hsl(160, 84%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-emerald-outline-md:hover { background: hsl(160, 84%, 55% / 0.18); border-color: hsl(160, 84%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-emerald-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(160, 84%, 85%), hsl(160, 84%, 55%) 55%, hsl(160, 84%, 38%));
+  color: hsl(160, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(160, 84%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-emerald-lg:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(160, 84%, 50% / 0.85); }
+.recipe-btn-emerald-lg:active { transform: scale(0.96); }
+
+.recipe-btn-emerald-outline-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: hsl(160, 84%, 55% / 0.08); border: 1px solid hsl(160, 84%, 55% / 0.45); color: hsl(160, 84%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-emerald-outline-lg:hover { background: hsl(160, 84%, 55% / 0.18); border-color: hsl(160, 84%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-teal-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(174, 72%, 85%), hsl(174, 72%, 55%) 55%, hsl(174, 72%, 38%));
+  color: hsl(174, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(174, 72%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-teal-sm:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(174, 72%, 50% / 0.85); }
+.recipe-btn-teal-sm:active { transform: scale(0.96); }
+
+.recipe-btn-teal-outline-sm {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 18px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600;
+  background: hsl(174, 72%, 55% / 0.08); border: 1px solid hsl(174, 72%, 55% / 0.45); color: hsl(174, 72%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-teal-outline-sm:hover { background: hsl(174, 72%, 55% / 0.18); border-color: hsl(174, 72%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-teal-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(174, 72%, 85%), hsl(174, 72%, 55%) 55%, hsl(174, 72%, 38%));
+  color: hsl(174, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(174, 72%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-teal-md:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(174, 72%, 50% / 0.85); }
+.recipe-btn-teal-md:active { transform: scale(0.96); }
+
+.recipe-btn-teal-outline-md {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600;
+  background: hsl(174, 72%, 55% / 0.08); border: 1px solid hsl(174, 72%, 55% / 0.45); color: hsl(174, 72%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-teal-outline-md:hover { background: hsl(174, 72%, 55% / 0.18); border-color: hsl(174, 72%, 70%); transform: translateY(-2px); }
+
+.recipe-btn-teal-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: linear-gradient(135deg, hsl(174, 72%, 85%), hsl(174, 72%, 55%) 55%, hsl(174, 72%, 38%));
+  color: hsl(174, 40%, 8%); box-shadow: 0 10px 28px -10px hsl(174, 72%, 50% / 0.7);
+  border: none; cursor: pointer; transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.recipe-btn-teal-lg:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 16px 40px -10px hsl(174, 72%, 50% / 0.85); }
+.recipe-btn-teal-lg:active { transform: scale(0.96); }
+
+.recipe-btn-teal-outline-lg {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 18px 40px; border-radius: 9999px; font-size: 1.05rem; font-weight: 600;
+  background: hsl(174, 72%, 55% / 0.08); border: 1px solid hsl(174, 72%, 55% / 0.45); color: hsl(174, 72%, 75%);
+  cursor: pointer; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.recipe-btn-teal-outline-lg:hover { background: hsl(174, 72%, 55% / 0.18); border-color: hsl(174, 72%, 70%); transform: translateY(-2px); }
+
+
+/* ---- Карточки (recipe-card) ---- */
+.recipe-card-1 {
+  position: relative; background: rgba(255, 255, 255, 0.021);
+  border: 1px solid rgba(255, 255, 255, 0.061);
+  border-radius: 16px; padding: 24px;
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 21px 51px -21px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-1:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-2 {
+  position: relative; background: rgba(255, 255, 255, 0.022);
+  border: 1px solid rgba(255, 255, 255, 0.063);
+  border-radius: 20px; padding: 24px;
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7), 0 0 32px -2px hsl(84, 81%, 55% / 0.25);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-2:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-3 {
+  position: relative; background: rgba(255, 255, 255, 0.023);
+  border: 1px solid rgba(255, 255, 255, 0.065);
+  border-radius: 24px; padding: 24px;
+  backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
+  box-shadow: 0 23px 53px -23px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-3:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-4 {
+  position: relative; background: rgba(255, 255, 255, 0.024);
+  border: 1px solid rgba(255, 255, 255, 0.066);
+  border-radius: 28px; padding: 24px;
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7), 0 0 34px -4px hsl(350, 89%, 55% / 0.25);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-4:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-5 {
+  position: relative; background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.068);
+  border-radius: 12px; padding: 24px;
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 25px 55px -25px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-5:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-6 {
+  position: relative; background: rgba(255, 255, 255, 0.026);
+  border: 1px solid rgba(255, 255, 255, 0.069);
+  border-radius: 16px; padding: 24px;
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7), 0 0 36px -6px hsl(199, 89%, 55% / 0.25);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-6:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-7 {
+  position: relative; background: rgba(255, 255, 255, 0.027);
+  border: 1px solid rgba(255, 255, 255, 0.070);
+  border-radius: 20px; padding: 24px;
+  backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
+  box-shadow: 0 27px 57px -27px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-7:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-8 {
+  position: relative; background: rgba(255, 255, 255, 0.028);
+  border: 1px solid rgba(255, 255, 255, 0.072);
+  border-radius: 24px; padding: 24px;
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7), 0 0 38px -8px hsl(38, 92%, 55% / 0.25);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-8:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-9 {
+  position: relative; background: rgba(255, 255, 255, 0.029);
+  border: 1px solid rgba(255, 255, 255, 0.073);
+  border-radius: 28px; padding: 24px;
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 29px 59px -29px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-9:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-10 {
+  position: relative; background: rgba(255, 255, 255, 0.030);
+  border: 1px solid rgba(255, 255, 255, 0.075);
+  border-radius: 12px; padding: 24px;
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7), 0 0 40px -10px hsl(160, 84%, 55% / 0.25);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-10:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-11 {
+  position: relative; background: rgba(255, 255, 255, 0.031);
+  border: 1px solid rgba(255, 255, 255, 0.076);
+  border-radius: 16px; padding: 24px;
+  backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
+  box-shadow: 0 31px 61px -31px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-11:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-12 {
+  position: relative; background: rgba(255, 255, 255, 0.032);
+  border: 1px solid rgba(255, 255, 255, 0.078);
+  border-radius: 20px; padding: 24px;
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7), 0 0 42px -12px hsl(24, 94%, 55% / 0.25);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-12:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-13 {
+  position: relative; background: rgba(255, 255, 255, 0.033);
+  border: 1px solid rgba(255, 255, 255, 0.080);
+  border-radius: 24px; padding: 24px;
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 33px 63px -33px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-13:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-14 {
+  position: relative; background: rgba(255, 255, 255, 0.034);
+  border: 1px solid rgba(255, 255, 255, 0.081);
+  border-radius: 28px; padding: 24px;
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7), 0 0 44px -14px hsl(84, 81%, 55% / 0.25);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-14:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-15 {
+  position: relative; background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.082);
+  border-radius: 12px; padding: 24px;
+  backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
+  box-shadow: 0 35px 65px -35px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-15:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-16 {
+  position: relative; background: rgba(255, 255, 255, 0.036);
+  border: 1px solid rgba(255, 255, 255, 0.084);
+  border-radius: 16px; padding: 24px;
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7), 0 0 46px -16px hsl(350, 89%, 55% / 0.25);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-16:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-17 {
+  position: relative; background: rgba(255, 255, 255, 0.037);
+  border: 1px solid rgba(255, 255, 255, 0.085);
+  border-radius: 20px; padding: 24px;
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 37px 67px -37px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-17:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-18 {
+  position: relative; background: rgba(255, 255, 255, 0.038);
+  border: 1px solid rgba(255, 255, 255, 0.087);
+  border-radius: 24px; padding: 24px;
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7), 0 0 48px -18px hsl(199, 89%, 55% / 0.25);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-18:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-19 {
+  position: relative; background: rgba(255, 255, 255, 0.039);
+  border: 1px solid rgba(255, 255, 255, 0.088);
+  border-radius: 28px; padding: 24px;
+  backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
+  box-shadow: 0 39px 69px -39px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-19:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-20 {
+  position: relative; background: rgba(255, 255, 255, 0.040);
+  border: 1px solid rgba(255, 255, 255, 0.090);
+  border-radius: 12px; padding: 24px;
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7), 0 0 50px -20px hsl(38, 92%, 55% / 0.25);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-20:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-21 {
+  position: relative; background: rgba(255, 255, 255, 0.041);
+  border: 1px solid rgba(255, 255, 255, 0.091);
+  border-radius: 16px; padding: 24px;
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 41px 71px -41px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-21:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-22 {
+  position: relative; background: rgba(255, 255, 255, 0.042);
+  border: 1px solid rgba(255, 255, 255, 0.093);
+  border-radius: 20px; padding: 24px;
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7), 0 0 52px -22px hsl(160, 84%, 55% / 0.25);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-22:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-23 {
+  position: relative; background: rgba(255, 255, 255, 0.043);
+  border: 1px solid rgba(255, 255, 255, 0.095);
+  border-radius: 24px; padding: 24px;
+  backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
+  box-shadow: 0 43px 73px -43px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-23:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-24 {
+  position: relative; background: rgba(255, 255, 255, 0.044);
+  border: 1px solid rgba(255, 255, 255, 0.096);
+  border-radius: 28px; padding: 24px;
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7), 0 0 54px -24px hsl(24, 94%, 55% / 0.25);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-24:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-25 {
+  position: relative; background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.098);
+  border-radius: 12px; padding: 24px;
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 45px 75px -45px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-25:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-26 {
+  position: relative; background: rgba(255, 255, 255, 0.046);
+  border: 1px solid rgba(255, 255, 255, 0.099);
+  border-radius: 16px; padding: 24px;
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7), 0 0 56px -26px hsl(84, 81%, 55% / 0.25);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-26:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-27 {
+  position: relative; background: rgba(255, 255, 255, 0.047);
+  border: 1px solid rgba(255, 255, 255, 0.101);
+  border-radius: 20px; padding: 24px;
+  backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
+  box-shadow: 0 47px 77px -47px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-27:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-28 {
+  position: relative; background: rgba(255, 255, 255, 0.048);
+  border: 1px solid rgba(255, 255, 255, 0.102);
+  border-radius: 24px; padding: 24px;
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7), 0 0 58px -28px hsl(350, 89%, 55% / 0.25);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-28:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-29 {
+  position: relative; background: rgba(255, 255, 255, 0.049);
+  border: 1px solid rgba(255, 255, 255, 0.104);
+  border-radius: 28px; padding: 24px;
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 49px 79px -49px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-29:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+.recipe-card-30 {
+  position: relative; background: rgba(255, 255, 255, 0.050);
+  border: 1px solid rgba(255, 255, 255, 0.105);
+  border-radius: 12px; padding: 24px;
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7), 0 0 60px -30px hsl(199, 89%, 55% / 0.25);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card-30:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, 0.18); }
+
+
+/* ---- Бейджи (recipe-badge) ---- */
+.recipe-badge-fire {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: hsl(24, 94%, 55% / 0.12); border: 1px solid hsl(24, 94%, 55% / 0.35); color: hsl(24, 94%, 80%);
+}
+.recipe-badge-fire-solid {
+  display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: linear-gradient(135deg, hsl(24, 94%, 75%), hsl(24, 94%, 48%)); color: hsl(24, 50%, 10%);
+  box-shadow: 0 6px 18px -6px hsl(24, 94%, 50% / 0.6);
+}
+.recipe-badge-ice {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: hsl(189, 94%, 55% / 0.12); border: 1px solid hsl(189, 94%, 55% / 0.35); color: hsl(189, 94%, 80%);
+}
+.recipe-badge-ice-solid {
+  display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: linear-gradient(135deg, hsl(189, 94%, 75%), hsl(189, 94%, 48%)); color: hsl(189, 50%, 10%);
+  box-shadow: 0 6px 18px -6px hsl(189, 94%, 50% / 0.6);
+}
+.recipe-badge-venom {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: hsl(84, 81%, 55% / 0.12); border: 1px solid hsl(84, 81%, 55% / 0.35); color: hsl(84, 81%, 80%);
+}
+.recipe-badge-venom-solid {
+  display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: linear-gradient(135deg, hsl(84, 81%, 75%), hsl(84, 81%, 48%)); color: hsl(84, 50%, 10%);
+  box-shadow: 0 6px 18px -6px hsl(84, 81%, 50% / 0.6);
+}
+.recipe-badge-royal {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: hsl(262, 83%, 55% / 0.12); border: 1px solid hsl(262, 83%, 55% / 0.35); color: hsl(262, 83%, 80%);
+}
+.recipe-badge-royal-solid {
+  display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: linear-gradient(135deg, hsl(262, 83%, 75%), hsl(262, 83%, 48%)); color: hsl(262, 50%, 10%);
+  box-shadow: 0 6px 18px -6px hsl(262, 83%, 50% / 0.6);
+}
+.recipe-badge-crimson {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: hsl(350, 89%, 55% / 0.12); border: 1px solid hsl(350, 89%, 55% / 0.35); color: hsl(350, 89%, 80%);
+}
+.recipe-badge-crimson-solid {
+  display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: linear-gradient(135deg, hsl(350, 89%, 75%), hsl(350, 89%, 48%)); color: hsl(350, 50%, 10%);
+  box-shadow: 0 6px 18px -6px hsl(350, 89%, 50% / 0.6);
+}
+.recipe-badge-gold {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: hsl(45, 93%, 55% / 0.12); border: 1px solid hsl(45, 93%, 55% / 0.35); color: hsl(45, 93%, 80%);
+}
+.recipe-badge-gold-solid {
+  display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: linear-gradient(135deg, hsl(45, 93%, 75%), hsl(45, 93%, 48%)); color: hsl(45, 50%, 10%);
+  box-shadow: 0 6px 18px -6px hsl(45, 93%, 50% / 0.6);
+}
+.recipe-badge-sky {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: hsl(199, 89%, 55% / 0.12); border: 1px solid hsl(199, 89%, 55% / 0.35); color: hsl(199, 89%, 80%);
+}
+.recipe-badge-sky-solid {
+  display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: linear-gradient(135deg, hsl(199, 89%, 75%), hsl(199, 89%, 48%)); color: hsl(199, 50%, 10%);
+  box-shadow: 0 6px 18px -6px hsl(199, 89%, 50% / 0.6);
+}
+.recipe-badge-rose {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: hsl(345, 85%, 55% / 0.12); border: 1px solid hsl(345, 85%, 55% / 0.35); color: hsl(345, 85%, 80%);
+}
+.recipe-badge-rose-solid {
+  display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: linear-gradient(135deg, hsl(345, 85%, 75%), hsl(345, 85%, 48%)); color: hsl(345, 50%, 10%);
+  box-shadow: 0 6px 18px -6px hsl(345, 85%, 50% / 0.6);
+}
+.recipe-badge-amber {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: hsl(38, 92%, 55% / 0.12); border: 1px solid hsl(38, 92%, 55% / 0.35); color: hsl(38, 92%, 80%);
+}
+.recipe-badge-amber-solid {
+  display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: linear-gradient(135deg, hsl(38, 92%, 75%), hsl(38, 92%, 48%)); color: hsl(38, 50%, 10%);
+  box-shadow: 0 6px 18px -6px hsl(38, 92%, 50% / 0.6);
+}
+.recipe-badge-indigo {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: hsl(239, 84%, 55% / 0.12); border: 1px solid hsl(239, 84%, 55% / 0.35); color: hsl(239, 84%, 80%);
+}
+.recipe-badge-indigo-solid {
+  display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: linear-gradient(135deg, hsl(239, 84%, 75%), hsl(239, 84%, 48%)); color: hsl(239, 50%, 10%);
+  box-shadow: 0 6px 18px -6px hsl(239, 84%, 50% / 0.6);
+}
+.recipe-badge-emerald {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: hsl(160, 84%, 55% / 0.12); border: 1px solid hsl(160, 84%, 55% / 0.35); color: hsl(160, 84%, 80%);
+}
+.recipe-badge-emerald-solid {
+  display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: linear-gradient(135deg, hsl(160, 84%, 75%), hsl(160, 84%, 48%)); color: hsl(160, 50%, 10%);
+  box-shadow: 0 6px 18px -6px hsl(160, 84%, 50% / 0.6);
+}
+.recipe-badge-teal {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: hsl(174, 72%, 55% / 0.12); border: 1px solid hsl(174, 72%, 55% / 0.35); color: hsl(174, 72%, 80%);
+}
+.recipe-badge-teal-solid {
+  display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  background: linear-gradient(135deg, hsl(174, 72%, 75%), hsl(174, 72%, 48%)); color: hsl(174, 50%, 10%);
+  box-shadow: 0 6px 18px -6px hsl(174, 72%, 50% / 0.6);
+}
+
+/* ---- Спиннеры (recipe-spinner) ---- */
+.recipe-spinner-1 {
+  width: 22px; height: 22px; border-radius: 50%;
+  border: 3px solid hsl(189, 94%, 55% / 0.2); border-top-color: hsl(189, 94%, 60%);
+  animation: spin-3 0.75s linear infinite;
+}
+.recipe-spinner-2 {
+  width: 24px; height: 24px; border-radius: 50%;
+  border: 3px solid hsl(84, 81%, 55% / 0.2); border-top-color: hsl(84, 81%, 60%);
+  animation: spin-3 0.80s linear infinite;
+}
+.recipe-spinner-3 {
+  width: 26px; height: 26px; border-radius: 50%;
+  border: 3px solid hsl(262, 83%, 55% / 0.2); border-top-color: hsl(262, 83%, 60%);
+  animation: spin-3 0.85s linear infinite;
+}
+.recipe-spinner-4 {
+  width: 28px; height: 28px; border-radius: 50%;
+  border: 3px solid hsl(350, 89%, 55% / 0.2); border-top-color: hsl(350, 89%, 60%);
+  animation: spin-3 0.90s linear infinite;
+}
+.recipe-spinner-5 {
+  width: 30px; height: 30px; border-radius: 50%;
+  border: 3px solid hsl(45, 93%, 55% / 0.2); border-top-color: hsl(45, 93%, 60%);
+  animation: spin-3 0.95s linear infinite;
+}
+.recipe-spinner-6 {
+  width: 32px; height: 32px; border-radius: 50%;
+  border: 3px solid hsl(199, 89%, 55% / 0.2); border-top-color: hsl(199, 89%, 60%);
+  animation: spin-3 1.00s linear infinite;
+}
+.recipe-spinner-7 {
+  width: 34px; height: 34px; border-radius: 50%;
+  border: 3px solid hsl(345, 85%, 55% / 0.2); border-top-color: hsl(345, 85%, 60%);
+  animation: spin-3 1.05s linear infinite;
+}
+.recipe-spinner-8 {
+  width: 36px; height: 36px; border-radius: 50%;
+  border: 3px solid hsl(38, 92%, 55% / 0.2); border-top-color: hsl(38, 92%, 60%);
+  animation: spin-3 1.10s linear infinite;
+}
+.recipe-spinner-9 {
+  width: 38px; height: 38px; border-radius: 50%;
+  border: 3px solid hsl(239, 84%, 55% / 0.2); border-top-color: hsl(239, 84%, 60%);
+  animation: spin-3 1.15s linear infinite;
+}
+.recipe-spinner-10 {
+  width: 40px; height: 40px; border-radius: 50%;
+  border: 3px solid hsl(160, 84%, 55% / 0.2); border-top-color: hsl(160, 84%, 60%);
+  animation: spin-3 1.20s linear infinite;
+}
+.recipe-spinner-11 {
+  width: 42px; height: 42px; border-radius: 50%;
+  border: 3px solid hsl(174, 72%, 55% / 0.2); border-top-color: hsl(174, 72%, 60%);
+  animation: spin-3 1.25s linear infinite;
+}
+.recipe-spinner-12 {
+  width: 44px; height: 44px; border-radius: 50%;
+  border: 3px solid hsl(24, 94%, 55% / 0.2); border-top-color: hsl(24, 94%, 60%);
+  animation: spin-3 1.30s linear infinite;
+}
+.recipe-spinner-13 {
+  width: 46px; height: 46px; border-radius: 50%;
+  border: 3px solid hsl(189, 94%, 55% / 0.2); border-top-color: hsl(189, 94%, 60%);
+  animation: spin-3 1.35s linear infinite;
+}
+.recipe-spinner-14 {
+  width: 48px; height: 48px; border-radius: 50%;
+  border: 3px solid hsl(84, 81%, 55% / 0.2); border-top-color: hsl(84, 81%, 60%);
+  animation: spin-3 1.40s linear infinite;
+}
+.recipe-spinner-15 {
+  width: 50px; height: 50px; border-radius: 50%;
+  border: 3px solid hsl(262, 83%, 55% / 0.2); border-top-color: hsl(262, 83%, 60%);
+  animation: spin-3 1.45s linear infinite;
+}
+.recipe-spinner-16 {
+  width: 52px; height: 52px; border-radius: 50%;
+  border: 3px solid hsl(350, 89%, 55% / 0.2); border-top-color: hsl(350, 89%, 60%);
+  animation: spin-3 1.50s linear infinite;
+}
+.recipe-spinner-17 {
+  width: 54px; height: 54px; border-radius: 50%;
+  border: 3px solid hsl(45, 93%, 55% / 0.2); border-top-color: hsl(45, 93%, 60%);
+  animation: spin-3 1.55s linear infinite;
+}
+.recipe-spinner-18 {
+  width: 56px; height: 56px; border-radius: 50%;
+  border: 3px solid hsl(199, 89%, 55% / 0.2); border-top-color: hsl(199, 89%, 60%);
+  animation: spin-3 1.60s linear infinite;
+}
+.recipe-spinner-19 {
+  width: 58px; height: 58px; border-radius: 50%;
+  border: 3px solid hsl(345, 85%, 55% / 0.2); border-top-color: hsl(345, 85%, 60%);
+  animation: spin-3 1.65s linear infinite;
+}
+.recipe-spinner-20 {
+  width: 60px; height: 60px; border-radius: 50%;
+  border: 3px solid hsl(38, 92%, 55% / 0.2); border-top-color: hsl(38, 92%, 60%);
+  animation: spin-3 1.70s linear infinite;
+}
+.recipe-spinner-21 {
+  width: 62px; height: 62px; border-radius: 50%;
+  border: 3px solid hsl(239, 84%, 55% / 0.2); border-top-color: hsl(239, 84%, 60%);
+  animation: spin-3 1.75s linear infinite;
+}
+.recipe-spinner-22 {
+  width: 64px; height: 64px; border-radius: 50%;
+  border: 3px solid hsl(160, 84%, 55% / 0.2); border-top-color: hsl(160, 84%, 60%);
+  animation: spin-3 1.80s linear infinite;
+}
+.recipe-spinner-23 {
+  width: 66px; height: 66px; border-radius: 50%;
+  border: 3px solid hsl(174, 72%, 55% / 0.2); border-top-color: hsl(174, 72%, 60%);
+  animation: spin-3 1.85s linear infinite;
+}
+.recipe-spinner-24 {
+  width: 68px; height: 68px; border-radius: 50%;
+  border: 3px solid hsl(24, 94%, 55% / 0.2); border-top-color: hsl(24, 94%, 60%);
+  animation: spin-3 1.90s linear infinite;
+}
+
+/* ---- Прогресс-бары (recipe-progress) ---- */
+.recipe-progress-fire {
+  width: 100%; height: 8px; border-radius: 9999px; background: hsl(24, 94%, 55% / 0.12); overflow: hidden;
+}
+.recipe-progress-fire > span {
+  display: block; height: 100%; border-radius: 9999px;
+  background: linear-gradient(90deg, hsl(24, 94%, 70%), hsl(24, 94%, 50%));
+  box-shadow: 0 0 12px hsl(24, 94%, 55% / 0.6); transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.recipe-progress-ice {
+  width: 100%; height: 8px; border-radius: 9999px; background: hsl(189, 94%, 55% / 0.12); overflow: hidden;
+}
+.recipe-progress-ice > span {
+  display: block; height: 100%; border-radius: 9999px;
+  background: linear-gradient(90deg, hsl(189, 94%, 70%), hsl(189, 94%, 50%));
+  box-shadow: 0 0 12px hsl(189, 94%, 55% / 0.6); transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.recipe-progress-venom {
+  width: 100%; height: 8px; border-radius: 9999px; background: hsl(84, 81%, 55% / 0.12); overflow: hidden;
+}
+.recipe-progress-venom > span {
+  display: block; height: 100%; border-radius: 9999px;
+  background: linear-gradient(90deg, hsl(84, 81%, 70%), hsl(84, 81%, 50%));
+  box-shadow: 0 0 12px hsl(84, 81%, 55% / 0.6); transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.recipe-progress-royal {
+  width: 100%; height: 8px; border-radius: 9999px; background: hsl(262, 83%, 55% / 0.12); overflow: hidden;
+}
+.recipe-progress-royal > span {
+  display: block; height: 100%; border-radius: 9999px;
+  background: linear-gradient(90deg, hsl(262, 83%, 70%), hsl(262, 83%, 50%));
+  box-shadow: 0 0 12px hsl(262, 83%, 55% / 0.6); transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.recipe-progress-crimson {
+  width: 100%; height: 8px; border-radius: 9999px; background: hsl(350, 89%, 55% / 0.12); overflow: hidden;
+}
+.recipe-progress-crimson > span {
+  display: block; height: 100%; border-radius: 9999px;
+  background: linear-gradient(90deg, hsl(350, 89%, 70%), hsl(350, 89%, 50%));
+  box-shadow: 0 0 12px hsl(350, 89%, 55% / 0.6); transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.recipe-progress-gold {
+  width: 100%; height: 8px; border-radius: 9999px; background: hsl(45, 93%, 55% / 0.12); overflow: hidden;
+}
+.recipe-progress-gold > span {
+  display: block; height: 100%; border-radius: 9999px;
+  background: linear-gradient(90deg, hsl(45, 93%, 70%), hsl(45, 93%, 50%));
+  box-shadow: 0 0 12px hsl(45, 93%, 55% / 0.6); transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.recipe-progress-sky {
+  width: 100%; height: 8px; border-radius: 9999px; background: hsl(199, 89%, 55% / 0.12); overflow: hidden;
+}
+.recipe-progress-sky > span {
+  display: block; height: 100%; border-radius: 9999px;
+  background: linear-gradient(90deg, hsl(199, 89%, 70%), hsl(199, 89%, 50%));
+  box-shadow: 0 0 12px hsl(199, 89%, 55% / 0.6); transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.recipe-progress-rose {
+  width: 100%; height: 8px; border-radius: 9999px; background: hsl(345, 85%, 55% / 0.12); overflow: hidden;
+}
+.recipe-progress-rose > span {
+  display: block; height: 100%; border-radius: 9999px;
+  background: linear-gradient(90deg, hsl(345, 85%, 70%), hsl(345, 85%, 50%));
+  box-shadow: 0 0 12px hsl(345, 85%, 55% / 0.6); transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.recipe-progress-amber {
+  width: 100%; height: 8px; border-radius: 9999px; background: hsl(38, 92%, 55% / 0.12); overflow: hidden;
+}
+.recipe-progress-amber > span {
+  display: block; height: 100%; border-radius: 9999px;
+  background: linear-gradient(90deg, hsl(38, 92%, 70%), hsl(38, 92%, 50%));
+  box-shadow: 0 0 12px hsl(38, 92%, 55% / 0.6); transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.recipe-progress-indigo {
+  width: 100%; height: 8px; border-radius: 9999px; background: hsl(239, 84%, 55% / 0.12); overflow: hidden;
+}
+.recipe-progress-indigo > span {
+  display: block; height: 100%; border-radius: 9999px;
+  background: linear-gradient(90deg, hsl(239, 84%, 70%), hsl(239, 84%, 50%));
+  box-shadow: 0 0 12px hsl(239, 84%, 55% / 0.6); transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.recipe-progress-emerald {
+  width: 100%; height: 8px; border-radius: 9999px; background: hsl(160, 84%, 55% / 0.12); overflow: hidden;
+}
+.recipe-progress-emerald > span {
+  display: block; height: 100%; border-radius: 9999px;
+  background: linear-gradient(90deg, hsl(160, 84%, 70%), hsl(160, 84%, 50%));
+  box-shadow: 0 0 12px hsl(160, 84%, 55% / 0.6); transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.recipe-progress-teal {
+  width: 100%; height: 8px; border-radius: 9999px; background: hsl(174, 72%, 55% / 0.12); overflow: hidden;
+}
+.recipe-progress-teal > span {
+  display: block; height: 100%; border-radius: 9999px;
+  background: linear-gradient(90deg, hsl(174, 72%, 70%), hsl(174, 72%, 50%));
+  box-shadow: 0 0 12px hsl(174, 72%, 55% / 0.6); transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ---- Паттерны фона (recipe-pattern) ---- */
+.recipe-pattern-1 { background-image: radial-gradient(circle, rgba(255,255,255,0.032) 1.5px, transparent 1.5px); background-size: 15px 15px; }
+.recipe-pattern-2 { background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.034) 0 2px, transparent 2px 18px); }
+.recipe-pattern-3 { background-image: repeating-linear-gradient(-45deg, rgba(255,255,255,0.036) 0 1px, transparent 1px 10.5px), repeating-linear-gradient(45deg, rgba(255,255,255,0.036) 0 1px, transparent 1px 10.5px); }
+.recipe-pattern-4 { background-image: linear-gradient(rgba(255,255,255,0.038) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.038) 1px, transparent 1px); background-size: 24px 24px; }
+.recipe-pattern-5 { background-image: radial-gradient(circle, rgba(255,255,255,0.040) 1.5px, transparent 1.5px); background-size: 27px 27px; }
+.recipe-pattern-6 { background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.042) 0 2px, transparent 2px 30px); }
+.recipe-pattern-7 { background-image: repeating-linear-gradient(-45deg, rgba(255,255,255,0.044) 0 1px, transparent 1px 16.5px), repeating-linear-gradient(45deg, rgba(255,255,255,0.044) 0 1px, transparent 1px 16.5px); }
+.recipe-pattern-8 { background-image: linear-gradient(rgba(255,255,255,0.046) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.046) 1px, transparent 1px); background-size: 36px 36px; }
+.recipe-pattern-9 { background-image: radial-gradient(circle, rgba(255,255,255,0.048) 1.5px, transparent 1.5px); background-size: 39px 39px; }
+.recipe-pattern-10 { background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.050) 0 2px, transparent 2px 42px); }
+.recipe-pattern-11 { background-image: repeating-linear-gradient(-45deg, rgba(255,255,255,0.052) 0 1px, transparent 1px 22.5px), repeating-linear-gradient(45deg, rgba(255,255,255,0.052) 0 1px, transparent 1px 22.5px); }
+.recipe-pattern-12 { background-image: linear-gradient(rgba(255,255,255,0.054) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.054) 1px, transparent 1px); background-size: 48px 48px; }
+.recipe-pattern-13 { background-image: radial-gradient(circle, rgba(255,255,255,0.056) 1.5px, transparent 1.5px); background-size: 51px 51px; }
+.recipe-pattern-14 { background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.058) 0 2px, transparent 2px 54px); }
+.recipe-pattern-15 { background-image: repeating-linear-gradient(-45deg, rgba(255,255,255,0.060) 0 1px, transparent 1px 28.5px), repeating-linear-gradient(45deg, rgba(255,255,255,0.060) 0 1px, transparent 1px 28.5px); }
+.recipe-pattern-16 { background-image: linear-gradient(rgba(255,255,255,0.062) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.062) 1px, transparent 1px); background-size: 60px 60px; }
+.recipe-pattern-17 { background-image: radial-gradient(circle, rgba(255,255,255,0.064) 1.5px, transparent 1.5px); background-size: 63px 63px; }
+.recipe-pattern-18 { background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.066) 0 2px, transparent 2px 66px); }
+.recipe-pattern-19 { background-image: repeating-linear-gradient(-45deg, rgba(255,255,255,0.068) 0 1px, transparent 1px 34.5px), repeating-linear-gradient(45deg, rgba(255,255,255,0.068) 0 1px, transparent 1px 34.5px); }
+.recipe-pattern-20 { background-image: linear-gradient(rgba(255,255,255,0.070) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.070) 1px, transparent 1px); background-size: 72px 72px; }
+
+/* ---- Разделители (recipe-divider) ---- */
+.recipe-divider-1 {
+  height: 1px; border: none;
+  background: linear-gradient(90deg, transparent, hsl(189, 94%, 55% / 0.35), transparent);
+  margin: 4px 0;
+}
+.recipe-divider-2 {
+  height: 1px; border: none;
+  background: linear-gradient(90deg, transparent, hsl(84, 81%, 55% / 0.40), transparent);
+  margin: 8px 0;
+}
+.recipe-divider-3 {
+  height: 1px; border: none;
+  background: linear-gradient(90deg, transparent, hsl(262, 83%, 55% / 0.45), transparent);
+  margin: 12px 0;
+}
+.recipe-divider-4 {
+  height: 1px; border: none;
+  background: linear-gradient(90deg, transparent, hsl(350, 89%, 55% / 0.50), transparent);
+  margin: 16px 0;
+}
+.recipe-divider-5 {
+  height: 1px; border: none;
+  background: linear-gradient(90deg, transparent, hsl(45, 93%, 55% / 0.55), transparent);
+  margin: 20px 0;
+}
+.recipe-divider-6 {
+  height: 1px; border: none;
+  background: linear-gradient(90deg, transparent, hsl(199, 89%, 55% / 0.60), transparent);
+  margin: 24px 0;
+}
+.recipe-divider-7 {
+  height: 1px; border: none;
+  background: linear-gradient(90deg, transparent, hsl(345, 85%, 55% / 0.65), transparent);
+  margin: 28px 0;
+}
+.recipe-divider-8 {
+  height: 1px; border: none;
+  background: linear-gradient(90deg, transparent, hsl(38, 92%, 55% / 0.70), transparent);
+  margin: 32px 0;
+}
+.recipe-divider-9 {
+  height: 1px; border: none;
+  background: linear-gradient(90deg, transparent, hsl(239, 84%, 55% / 0.75), transparent);
+  margin: 36px 0;
+}
+.recipe-divider-10 {
+  height: 1px; border: none;
+  background: linear-gradient(90deg, transparent, hsl(160, 84%, 55% / 0.80), transparent);
+  margin: 40px 0;
+}
+.recipe-divider-11 {
+  height: 1px; border: none;
+  background: linear-gradient(90deg, transparent, hsl(174, 72%, 55% / 0.85), transparent);
+  margin: 44px 0;
+}
+.recipe-divider-12 {
+  height: 1px; border: none;
+  background: linear-gradient(90deg, transparent, hsl(24, 94%, 55% / 0.90), transparent);
+  margin: 48px 0;
+}
+
+/* ---- Аватары (recipe-avatar) ---- */
+.recipe-avatar-1 {
+  width: 32px; height: 32px; border-radius: 14px;
+  background: linear-gradient(135deg, hsl(189, 94%, 75%), hsl(189, 94%, 45%));
+  display: grid; place-items: center; font-weight: 800; color: hsl(189, 50%, 10%);
+  box-shadow: 0 0 0 2px hsl(189, 94%, 55% / 0.3), 0 8px 20px -8px hsl(189, 94%, 50% / 0.6);
+}
+.recipe-avatar-2 {
+  width: 36px; height: 36px; border-radius: 8px;
+  background: linear-gradient(135deg, hsl(84, 81%, 75%), hsl(84, 81%, 45%));
+  display: grid; place-items: center; font-weight: 800; color: hsl(84, 50%, 10%);
+  box-shadow: 0 0 0 2px hsl(84, 81%, 55% / 0.3), 0 8px 20px -8px hsl(84, 81%, 50% / 0.6);
+}
+.recipe-avatar-3 {
+  width: 40px; height: 40px; border-radius: 50%;
+  background: linear-gradient(135deg, hsl(262, 83%, 75%), hsl(262, 83%, 45%));
+  display: grid; place-items: center; font-weight: 800; color: hsl(262, 50%, 10%);
+  box-shadow: 0 0 0 2px hsl(262, 83%, 55% / 0.3), 0 8px 20px -8px hsl(262, 83%, 50% / 0.6);
+}
+.recipe-avatar-4 {
+  width: 44px; height: 44px; border-radius: 14px;
+  background: linear-gradient(135deg, hsl(350, 89%, 75%), hsl(350, 89%, 45%));
+  display: grid; place-items: center; font-weight: 800; color: hsl(350, 50%, 10%);
+  box-shadow: 0 0 0 2px hsl(350, 89%, 55% / 0.3), 0 8px 20px -8px hsl(350, 89%, 50% / 0.6);
+}
+.recipe-avatar-5 {
+  width: 48px; height: 48px; border-radius: 8px;
+  background: linear-gradient(135deg, hsl(45, 93%, 75%), hsl(45, 93%, 45%));
+  display: grid; place-items: center; font-weight: 800; color: hsl(45, 50%, 10%);
+  box-shadow: 0 0 0 2px hsl(45, 93%, 55% / 0.3), 0 8px 20px -8px hsl(45, 93%, 50% / 0.6);
+}
+.recipe-avatar-6 {
+  width: 52px; height: 52px; border-radius: 50%;
+  background: linear-gradient(135deg, hsl(199, 89%, 75%), hsl(199, 89%, 45%));
+  display: grid; place-items: center; font-weight: 800; color: hsl(199, 50%, 10%);
+  box-shadow: 0 0 0 2px hsl(199, 89%, 55% / 0.3), 0 8px 20px -8px hsl(199, 89%, 50% / 0.6);
+}
+.recipe-avatar-7 {
+  width: 56px; height: 56px; border-radius: 14px;
+  background: linear-gradient(135deg, hsl(345, 85%, 75%), hsl(345, 85%, 45%));
+  display: grid; place-items: center; font-weight: 800; color: hsl(345, 50%, 10%);
+  box-shadow: 0 0 0 2px hsl(345, 85%, 55% / 0.3), 0 8px 20px -8px hsl(345, 85%, 50% / 0.6);
+}
+.recipe-avatar-8 {
+  width: 60px; height: 60px; border-radius: 8px;
+  background: linear-gradient(135deg, hsl(38, 92%, 75%), hsl(38, 92%, 45%));
+  display: grid; place-items: center; font-weight: 800; color: hsl(38, 50%, 10%);
+  box-shadow: 0 0 0 2px hsl(38, 92%, 55% / 0.3), 0 8px 20px -8px hsl(38, 92%, 50% / 0.6);
+}
+.recipe-avatar-9 {
+  width: 64px; height: 64px; border-radius: 50%;
+  background: linear-gradient(135deg, hsl(239, 84%, 75%), hsl(239, 84%, 45%));
+  display: grid; place-items: center; font-weight: 800; color: hsl(239, 50%, 10%);
+  box-shadow: 0 0 0 2px hsl(239, 84%, 55% / 0.3), 0 8px 20px -8px hsl(239, 84%, 50% / 0.6);
+}
+.recipe-avatar-10 {
+  width: 68px; height: 68px; border-radius: 14px;
+  background: linear-gradient(135deg, hsl(160, 84%, 75%), hsl(160, 84%, 45%));
+  display: grid; place-items: center; font-weight: 800; color: hsl(160, 50%, 10%);
+  box-shadow: 0 0 0 2px hsl(160, 84%, 55% / 0.3), 0 8px 20px -8px hsl(160, 84%, 50% / 0.6);
+}
+.recipe-avatar-11 {
+  width: 72px; height: 72px; border-radius: 8px;
+  background: linear-gradient(135deg, hsl(174, 72%, 75%), hsl(174, 72%, 45%));
+  display: grid; place-items: center; font-weight: 800; color: hsl(174, 50%, 10%);
+  box-shadow: 0 0 0 2px hsl(174, 72%, 55% / 0.3), 0 8px 20px -8px hsl(174, 72%, 50% / 0.6);
+}
+.recipe-avatar-12 {
+  width: 76px; height: 76px; border-radius: 50%;
+  background: linear-gradient(135deg, hsl(24, 94%, 75%), hsl(24, 94%, 45%));
+  display: grid; place-items: center; font-weight: 800; color: hsl(24, 50%, 10%);
+  box-shadow: 0 0 0 2px hsl(24, 94%, 55% / 0.3), 0 8px 20px -8px hsl(24, 94%, 50% / 0.6);
+}
+
+/* ---- Hover-эффекты (recipe-hover) ---- */
+.recipe-hover-1 { transition: transform 0.35s ease; } .recipe-hover-1:hover { transform: scale(1.005); }
+.recipe-hover-2 { transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); } .recipe-hover-2:hover { transform: rotate(2deg) scale(1.03); }
+.recipe-hover-3 { transition: box-shadow 0.35s ease, transform 0.35s ease; } .recipe-hover-3:hover { box-shadow: 0 3px 7.5px -1.5px rgba(0, 0, 0, 0.6); transform: translateY(-2px); }
+.recipe-hover-4 { transition: filter 0.35s ease; } .recipe-hover-4:hover { filter: brightness(1.04) saturate(1.2); }
+.recipe-hover-5 { transition: transform 0.3s ease, letter-spacing 0.3s ease; } .recipe-hover-5:hover { transform: skewX(-0deg); letter-spacing: 0px; }
+.recipe-hover-6 { transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1); } .recipe-hover-6:hover { transform: translateY(-10px) scale(1.01); }
+.recipe-hover-7 { transition: transform 0.35s ease; } .recipe-hover-7:hover { transform: scale(1.035); }
+.recipe-hover-8 { transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); } .recipe-hover-8:hover { transform: rotate(0deg) scale(1.03); }
+.recipe-hover-9 { transition: box-shadow 0.35s ease, transform 0.35s ease; } .recipe-hover-9:hover { box-shadow: 0 9px 22.5px -4.5px rgba(0, 0, 0, 0.6); transform: translateY(-2px); }
+.recipe-hover-10 { transition: filter 0.35s ease; } .recipe-hover-10:hover { filter: brightness(1.10) saturate(1.2); }
+.recipe-hover-11 { transition: transform 0.3s ease, letter-spacing 0.3s ease; } .recipe-hover-11:hover { transform: skewX(-1deg); letter-spacing: 0.4px; }
+.recipe-hover-12 { transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1); } .recipe-hover-12:hover { transform: translateY(-6px) scale(1.01); }
+.recipe-hover-13 { transition: transform 0.35s ease; } .recipe-hover-13:hover { transform: scale(1.065); }
+.recipe-hover-14 { transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); } .recipe-hover-14:hover { transform: rotate(2deg) scale(1.03); }
+.recipe-hover-15 { transition: box-shadow 0.35s ease, transform 0.35s ease; } .recipe-hover-15:hover { box-shadow: 0 15px 37.5px -7.5px rgba(0, 0, 0, 0.6); transform: translateY(-2px); }
+.recipe-hover-16 { transition: filter 0.35s ease; } .recipe-hover-16:hover { filter: brightness(1.16) saturate(1.2); }
+.recipe-hover-17 { transition: transform 0.3s ease, letter-spacing 0.3s ease; } .recipe-hover-17:hover { transform: skewX(-2deg); letter-spacing: 0.8px; }
+.recipe-hover-18 { transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1); } .recipe-hover-18:hover { transform: translateY(-12px) scale(1.01); }
+.recipe-hover-19 { transition: transform 0.35s ease; } .recipe-hover-19:hover { transform: scale(1.095); }
+.recipe-hover-20 { transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); } .recipe-hover-20:hover { transform: rotate(0deg) scale(1.03); }
+.recipe-hover-21 { transition: box-shadow 0.35s ease, transform 0.35s ease; } .recipe-hover-21:hover { box-shadow: 0 21px 52.5px -10.5px rgba(0, 0, 0, 0.6); transform: translateY(-2px); }
+.recipe-hover-22 { transition: filter 0.35s ease; } .recipe-hover-22:hover { filter: brightness(1.22) saturate(1.2); }
+.recipe-hover-23 { transition: transform 0.3s ease, letter-spacing 0.3s ease; } .recipe-hover-23:hover { transform: skewX(-3deg); letter-spacing: 1.2000000000000002px; }
+.recipe-hover-24 { transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1); } .recipe-hover-24:hover { transform: translateY(-8px) scale(1.01); }
+.recipe-hover-25 { transition: transform 0.35s ease; } .recipe-hover-25:hover { transform: scale(1.125); }
+.recipe-hover-26 { transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); } .recipe-hover-26:hover { transform: rotate(2deg) scale(1.03); }
+.recipe-hover-27 { transition: box-shadow 0.35s ease, transform 0.35s ease; } .recipe-hover-27:hover { box-shadow: 0 27px 67.5px -13.5px rgba(0, 0, 0, 0.6); transform: translateY(-2px); }
+.recipe-hover-28 { transition: filter 0.35s ease; } .recipe-hover-28:hover { filter: brightness(1.28) saturate(1.2); }
+.recipe-hover-29 { transition: transform 0.3s ease, letter-spacing 0.3s ease; } .recipe-hover-29:hover { transform: skewX(-4deg); letter-spacing: 1.6px; }
+.recipe-hover-30 { transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1); } .recipe-hover-30:hover { transform: translateY(-4px) scale(1.01); }
+
+/* ---- Оверлеи (recipe-overlay) ---- */
+.recipe-overlay-1 {
+  position: absolute; inset: 0; background: linear-gradient(180deg, transparent 3%, hsl(189, 94%, 20% / 0.44) 100%);
+}
+.recipe-overlay-2 {
+  position: absolute; inset: 0; background: linear-gradient(180deg, transparent 6%, hsl(84, 81%, 20% / 0.48) 100%);
+}
+.recipe-overlay-3 {
+  position: absolute; inset: 0; background: linear-gradient(180deg, transparent 9%, hsl(262, 83%, 20% / 0.52) 100%);
+}
+.recipe-overlay-4 {
+  position: absolute; inset: 0; background: linear-gradient(180deg, transparent 12%, hsl(350, 89%, 20% / 0.56) 100%);
+}
+.recipe-overlay-5 {
+  position: absolute; inset: 0; background: linear-gradient(180deg, transparent 15%, hsl(45, 93%, 20% / 0.60) 100%);
+}
+.recipe-overlay-6 {
+  position: absolute; inset: 0; background: linear-gradient(180deg, transparent 18%, hsl(199, 89%, 20% / 0.64) 100%);
+}
+.recipe-overlay-7 {
+  position: absolute; inset: 0; background: linear-gradient(180deg, transparent 21%, hsl(345, 85%, 20% / 0.68) 100%);
+}
+.recipe-overlay-8 {
+  position: absolute; inset: 0; background: linear-gradient(180deg, transparent 24%, hsl(38, 92%, 20% / 0.72) 100%);
+}
+.recipe-overlay-9 {
+  position: absolute; inset: 0; background: linear-gradient(180deg, transparent 27%, hsl(239, 84%, 20% / 0.76) 100%);
+}
+.recipe-overlay-10 {
+  position: absolute; inset: 0; background: linear-gradient(180deg, transparent 30%, hsl(160, 84%, 20% / 0.80) 100%);
+}
+.recipe-overlay-11 {
+  position: absolute; inset: 0; background: linear-gradient(180deg, transparent 33%, hsl(174, 72%, 20% / 0.84) 100%);
+}
+.recipe-overlay-12 {
+  position: absolute; inset: 0; background: linear-gradient(180deg, transparent 36%, hsl(24, 94%, 20% / 0.88) 100%);
+}
+
+/* ---- Empty states (recipe-empty) ---- */
+.recipe-empty-1 {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 9px;
+  padding: 36px; text-align: center; color: hsl(189, 94%, 60% / 0.8);
+}
+.recipe-empty-2 {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  padding: 40px; text-align: center; color: hsl(84, 81%, 60% / 0.8);
+}
+.recipe-empty-3 {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 11px;
+  padding: 44px; text-align: center; color: hsl(262, 83%, 60% / 0.8);
+}
+.recipe-empty-4 {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
+  padding: 48px; text-align: center; color: hsl(350, 89%, 60% / 0.8);
+}
+.recipe-empty-5 {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 13px;
+  padding: 52px; text-align: center; color: hsl(45, 93%, 60% / 0.8);
+}
+.recipe-empty-6 {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+  padding: 56px; text-align: center; color: hsl(199, 89%, 60% / 0.8);
+}
+.recipe-empty-7 {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 15px;
+  padding: 60px; text-align: center; color: hsl(345, 85%, 60% / 0.8);
+}
+.recipe-empty-8 {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+  padding: 64px; text-align: center; color: hsl(38, 92%, 60% / 0.8);
+}
+.recipe-empty-9 {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 17px;
+  padding: 68px; text-align: center; color: hsl(239, 84%, 60% / 0.8);
+}
+.recipe-empty-10 {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+  padding: 72px; text-align: center; color: hsl(160, 84%, 60% / 0.8);
+}
+
+/* ---- Табы (recipe-tab) ---- */
+.recipe-tabs-1 { display: flex; gap: 6px; padding: 6px; border-radius: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.07); }
+.recipe-tab-1 {
+  flex: 1; padding: 10px 16px; border-radius: 10px; text-align: center; font-size: 0.85rem; font-weight: 600;
+  color: var(--text-mid, #b8b8c4); cursor: pointer; transition: all 0.25s ease;
+}
+.recipe-tab-1.active, .recipe-tab-1:hover {
+  background: hsl(189, 94%, 55% / 0.15); color: hsl(189, 94%, 80%);
+  box-shadow: 0 4px 14px -6px hsl(189, 94%, 50% / 0.5);
+}
+.recipe-tabs-2 { display: flex; gap: 6px; padding: 6px; border-radius: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.07); }
+.recipe-tab-2 {
+  flex: 1; padding: 10px 16px; border-radius: 10px; text-align: center; font-size: 0.85rem; font-weight: 600;
+  color: var(--text-mid, #b8b8c4); cursor: pointer; transition: all 0.25s ease;
+}
+.recipe-tab-2.active, .recipe-tab-2:hover {
+  background: hsl(84, 81%, 55% / 0.15); color: hsl(84, 81%, 80%);
+  box-shadow: 0 4px 14px -6px hsl(84, 81%, 50% / 0.5);
+}
+.recipe-tabs-3 { display: flex; gap: 6px; padding: 6px; border-radius: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.07); }
+.recipe-tab-3 {
+  flex: 1; padding: 10px 16px; border-radius: 10px; text-align: center; font-size: 0.85rem; font-weight: 600;
+  color: var(--text-mid, #b8b8c4); cursor: pointer; transition: all 0.25s ease;
+}
+.recipe-tab-3.active, .recipe-tab-3:hover {
+  background: hsl(262, 83%, 55% / 0.15); color: hsl(262, 83%, 80%);
+  box-shadow: 0 4px 14px -6px hsl(262, 83%, 50% / 0.5);
+}
+.recipe-tabs-4 { display: flex; gap: 6px; padding: 6px; border-radius: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.07); }
+.recipe-tab-4 {
+  flex: 1; padding: 10px 16px; border-radius: 10px; text-align: center; font-size: 0.85rem; font-weight: 600;
+  color: var(--text-mid, #b8b8c4); cursor: pointer; transition: all 0.25s ease;
+}
+.recipe-tab-4.active, .recipe-tab-4:hover {
+  background: hsl(350, 89%, 55% / 0.15); color: hsl(350, 89%, 80%);
+  box-shadow: 0 4px 14px -6px hsl(350, 89%, 50% / 0.5);
+}
+.recipe-tabs-5 { display: flex; gap: 6px; padding: 6px; border-radius: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.07); }
+.recipe-tab-5 {
+  flex: 1; padding: 10px 16px; border-radius: 10px; text-align: center; font-size: 0.85rem; font-weight: 600;
+  color: var(--text-mid, #b8b8c4); cursor: pointer; transition: all 0.25s ease;
+}
+.recipe-tab-5.active, .recipe-tab-5:hover {
+  background: hsl(45, 93%, 55% / 0.15); color: hsl(45, 93%, 80%);
+  box-shadow: 0 4px 14px -6px hsl(45, 93%, 50% / 0.5);
+}
+.recipe-tabs-6 { display: flex; gap: 6px; padding: 6px; border-radius: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.07); }
+.recipe-tab-6 {
+  flex: 1; padding: 10px 16px; border-radius: 10px; text-align: center; font-size: 0.85rem; font-weight: 600;
+  color: var(--text-mid, #b8b8c4); cursor: pointer; transition: all 0.25s ease;
+}
+.recipe-tab-6.active, .recipe-tab-6:hover {
+  background: hsl(199, 89%, 55% / 0.15); color: hsl(199, 89%, 80%);
+  box-shadow: 0 4px 14px -6px hsl(199, 89%, 50% / 0.5);
+}
+.recipe-tabs-7 { display: flex; gap: 6px; padding: 6px; border-radius: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.07); }
+.recipe-tab-7 {
+  flex: 1; padding: 10px 16px; border-radius: 10px; text-align: center; font-size: 0.85rem; font-weight: 600;
+  color: var(--text-mid, #b8b8c4); cursor: pointer; transition: all 0.25s ease;
+}
+.recipe-tab-7.active, .recipe-tab-7:hover {
+  background: hsl(345, 85%, 55% / 0.15); color: hsl(345, 85%, 80%);
+  box-shadow: 0 4px 14px -6px hsl(345, 85%, 50% / 0.5);
+}
+.recipe-tabs-8 { display: flex; gap: 6px; padding: 6px; border-radius: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.07); }
+.recipe-tab-8 {
+  flex: 1; padding: 10px 16px; border-radius: 10px; text-align: center; font-size: 0.85rem; font-weight: 600;
+  color: var(--text-mid, #b8b8c4); cursor: pointer; transition: all 0.25s ease;
+}
+.recipe-tab-8.active, .recipe-tab-8:hover {
+  background: hsl(38, 92%, 55% / 0.15); color: hsl(38, 92%, 80%);
+  box-shadow: 0 4px 14px -6px hsl(38, 92%, 50% / 0.5);
+}
+.recipe-tabs-9 { display: flex; gap: 6px; padding: 6px; border-radius: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.07); }
+.recipe-tab-9 {
+  flex: 1; padding: 10px 16px; border-radius: 10px; text-align: center; font-size: 0.85rem; font-weight: 600;
+  color: var(--text-mid, #b8b8c4); cursor: pointer; transition: all 0.25s ease;
+}
+.recipe-tab-9.active, .recipe-tab-9:hover {
+  background: hsl(239, 84%, 55% / 0.15); color: hsl(239, 84%, 80%);
+  box-shadow: 0 4px 14px -6px hsl(239, 84%, 50% / 0.5);
+}
+.recipe-tabs-10 { display: flex; gap: 6px; padding: 6px; border-radius: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.07); }
+.recipe-tab-10 {
+  flex: 1; padding: 10px 16px; border-radius: 10px; text-align: center; font-size: 0.85rem; font-weight: 600;
+  color: var(--text-mid, #b8b8c4); cursor: pointer; transition: all 0.25s ease;
+}
+.recipe-tab-10.active, .recipe-tab-10:hover {
+  background: hsl(160, 84%, 55% / 0.15); color: hsl(160, 84%, 80%);
+  box-shadow: 0 4px 14px -6px hsl(160, 84%, 50% / 0.5);
+}
+.recipe-tabs-11 { display: flex; gap: 6px; padding: 6px; border-radius: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.07); }
+.recipe-tab-11 {
+  flex: 1; padding: 10px 16px; border-radius: 10px; text-align: center; font-size: 0.85rem; font-weight: 600;
+  color: var(--text-mid, #b8b8c4); cursor: pointer; transition: all 0.25s ease;
+}
+.recipe-tab-11.active, .recipe-tab-11:hover {
+  background: hsl(174, 72%, 55% / 0.15); color: hsl(174, 72%, 80%);
+  box-shadow: 0 4px 14px -6px hsl(174, 72%, 50% / 0.5);
+}
+.recipe-tabs-12 { display: flex; gap: 6px; padding: 6px; border-radius: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.07); }
+.recipe-tab-12 {
+  flex: 1; padding: 10px 16px; border-radius: 10px; text-align: center; font-size: 0.85rem; font-weight: 600;
+  color: var(--text-mid, #b8b8c4); cursor: pointer; transition: all 0.25s ease;
+}
+.recipe-tab-12.active, .recipe-tab-12:hover {
+  background: hsl(24, 94%, 55% / 0.15); color: hsl(24, 94%, 80%);
+  box-shadow: 0 4px 14px -6px hsl(24, 94%, 50% / 0.5);
+}
+
+/* ---- Тултипы (recipe-tip) ---- */
+.recipe-tip-1 { position: relative; }
+.recipe-tip-1::after {
+  content: attr(data-tip); position: absolute; right: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(189, 20%, 12%);
+  border: 1px solid hsl(189, 94%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-1:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-2 { position: relative; }
+.recipe-tip-2::after {
+  content: attr(data-tip); position: absolute; bottom: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(84, 20%, 12%);
+  border: 1px solid hsl(84, 81%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-2:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-3 { position: relative; }
+.recipe-tip-3::after {
+  content: attr(data-tip); position: absolute; left: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(262, 20%, 12%);
+  border: 1px solid hsl(262, 83%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-3:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-4 { position: relative; }
+.recipe-tip-4::after {
+  content: attr(data-tip); position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(350, 20%, 12%);
+  border: 1px solid hsl(350, 89%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-4:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-5 { position: relative; }
+.recipe-tip-5::after {
+  content: attr(data-tip); position: absolute; right: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(45, 20%, 12%);
+  border: 1px solid hsl(45, 93%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-5:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-6 { position: relative; }
+.recipe-tip-6::after {
+  content: attr(data-tip); position: absolute; bottom: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(199, 20%, 12%);
+  border: 1px solid hsl(199, 89%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-6:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-7 { position: relative; }
+.recipe-tip-7::after {
+  content: attr(data-tip); position: absolute; left: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(345, 20%, 12%);
+  border: 1px solid hsl(345, 85%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-7:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-8 { position: relative; }
+.recipe-tip-8::after {
+  content: attr(data-tip); position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(38, 20%, 12%);
+  border: 1px solid hsl(38, 92%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-8:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-9 { position: relative; }
+.recipe-tip-9::after {
+  content: attr(data-tip); position: absolute; right: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(239, 20%, 12%);
+  border: 1px solid hsl(239, 84%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-9:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-10 { position: relative; }
+.recipe-tip-10::after {
+  content: attr(data-tip); position: absolute; bottom: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(160, 20%, 12%);
+  border: 1px solid hsl(160, 84%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-10:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-11 { position: relative; }
+.recipe-tip-11::after {
+  content: attr(data-tip); position: absolute; left: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(174, 20%, 12%);
+  border: 1px solid hsl(174, 72%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-11:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-12 { position: relative; }
+.recipe-tip-12::after {
+  content: attr(data-tip); position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(24, 20%, 12%);
+  border: 1px solid hsl(24, 94%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-12:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-13 { position: relative; }
+.recipe-tip-13::after {
+  content: attr(data-tip); position: absolute; right: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(189, 20%, 12%);
+  border: 1px solid hsl(189, 94%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-13:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-14 { position: relative; }
+.recipe-tip-14::after {
+  content: attr(data-tip); position: absolute; bottom: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(84, 20%, 12%);
+  border: 1px solid hsl(84, 81%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-14:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-15 { position: relative; }
+.recipe-tip-15::after {
+  content: attr(data-tip); position: absolute; left: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(262, 20%, 12%);
+  border: 1px solid hsl(262, 83%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-15:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-16 { position: relative; }
+.recipe-tip-16::after {
+  content: attr(data-tip); position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(350, 20%, 12%);
+  border: 1px solid hsl(350, 89%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-16:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-17 { position: relative; }
+.recipe-tip-17::after {
+  content: attr(data-tip); position: absolute; right: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(45, 20%, 12%);
+  border: 1px solid hsl(45, 93%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-17:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-18 { position: relative; }
+.recipe-tip-18::after {
+  content: attr(data-tip); position: absolute; bottom: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(199, 20%, 12%);
+  border: 1px solid hsl(199, 89%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-18:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-19 { position: relative; }
+.recipe-tip-19::after {
+  content: attr(data-tip); position: absolute; left: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(345, 20%, 12%);
+  border: 1px solid hsl(345, 85%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-19:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-20 { position: relative; }
+.recipe-tip-20::after {
+  content: attr(data-tip); position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(38, 20%, 12%);
+  border: 1px solid hsl(38, 92%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-20:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-21 { position: relative; }
+.recipe-tip-21::after {
+  content: attr(data-tip); position: absolute; right: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(239, 20%, 12%);
+  border: 1px solid hsl(239, 84%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-21:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-22 { position: relative; }
+.recipe-tip-22::after {
+  content: attr(data-tip); position: absolute; bottom: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(160, 20%, 12%);
+  border: 1px solid hsl(160, 84%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-22:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-23 { position: relative; }
+.recipe-tip-23::after {
+  content: attr(data-tip); position: absolute; left: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(174, 20%, 12%);
+  border: 1px solid hsl(174, 72%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-23:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.recipe-tip-24 { position: relative; }
+.recipe-tip-24::after {
+  content: attr(data-tip); position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(6px);
+  padding: 8px 14px; border-radius: 8px; background: hsl(24, 20%, 12%);
+  border: 1px solid hsl(24, 94%, 55% / 0.4); color: #fff; font-size: 0.74rem; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease; z-index: 50;
+}
+.recipe-tip-24:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* ---- Поля ввода (recipe-input) ---- */
+.recipe-input-1 {
+  width: 100%; padding: 12px 16px; border-radius: 12px; font-size: 0.92rem;
+  background: hsl(189, 20%, 10% / 0.6); border: 1px solid hsl(189, 94%, 55% / 0.25); color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; outline: none;
+}
+.recipe-input-1:focus { border-color: hsl(189, 94%, 60%); box-shadow: 0 0 0 4px hsl(189, 94%, 55% / 0.15); }
+.recipe-input-1::placeholder { color: rgba(255, 255, 255, 0.35); }
+.recipe-input-2 {
+  width: 100%; padding: 12px 16px; border-radius: 12px; font-size: 0.92rem;
+  background: hsl(84, 20%, 10% / 0.6); border: 1px solid hsl(84, 81%, 55% / 0.25); color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; outline: none;
+}
+.recipe-input-2:focus { border-color: hsl(84, 81%, 60%); box-shadow: 0 0 0 4px hsl(84, 81%, 55% / 0.15); }
+.recipe-input-2::placeholder { color: rgba(255, 255, 255, 0.35); }
+.recipe-input-3 {
+  width: 100%; padding: 12px 16px; border-radius: 12px; font-size: 0.92rem;
+  background: hsl(262, 20%, 10% / 0.6); border: 1px solid hsl(262, 83%, 55% / 0.25); color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; outline: none;
+}
+.recipe-input-3:focus { border-color: hsl(262, 83%, 60%); box-shadow: 0 0 0 4px hsl(262, 83%, 55% / 0.15); }
+.recipe-input-3::placeholder { color: rgba(255, 255, 255, 0.35); }
+.recipe-input-4 {
+  width: 100%; padding: 12px 16px; border-radius: 12px; font-size: 0.92rem;
+  background: hsl(350, 20%, 10% / 0.6); border: 1px solid hsl(350, 89%, 55% / 0.25); color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; outline: none;
+}
+.recipe-input-4:focus { border-color: hsl(350, 89%, 60%); box-shadow: 0 0 0 4px hsl(350, 89%, 55% / 0.15); }
+.recipe-input-4::placeholder { color: rgba(255, 255, 255, 0.35); }
+.recipe-input-5 {
+  width: 100%; padding: 12px 16px; border-radius: 12px; font-size: 0.92rem;
+  background: hsl(45, 20%, 10% / 0.6); border: 1px solid hsl(45, 93%, 55% / 0.25); color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; outline: none;
+}
+.recipe-input-5:focus { border-color: hsl(45, 93%, 60%); box-shadow: 0 0 0 4px hsl(45, 93%, 55% / 0.15); }
+.recipe-input-5::placeholder { color: rgba(255, 255, 255, 0.35); }
+.recipe-input-6 {
+  width: 100%; padding: 12px 16px; border-radius: 12px; font-size: 0.92rem;
+  background: hsl(199, 20%, 10% / 0.6); border: 1px solid hsl(199, 89%, 55% / 0.25); color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; outline: none;
+}
+.recipe-input-6:focus { border-color: hsl(199, 89%, 60%); box-shadow: 0 0 0 4px hsl(199, 89%, 55% / 0.15); }
+.recipe-input-6::placeholder { color: rgba(255, 255, 255, 0.35); }
+.recipe-input-7 {
+  width: 100%; padding: 12px 16px; border-radius: 12px; font-size: 0.92rem;
+  background: hsl(345, 20%, 10% / 0.6); border: 1px solid hsl(345, 85%, 55% / 0.25); color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; outline: none;
+}
+.recipe-input-7:focus { border-color: hsl(345, 85%, 60%); box-shadow: 0 0 0 4px hsl(345, 85%, 55% / 0.15); }
+.recipe-input-7::placeholder { color: rgba(255, 255, 255, 0.35); }
+.recipe-input-8 {
+  width: 100%; padding: 12px 16px; border-radius: 12px; font-size: 0.92rem;
+  background: hsl(38, 20%, 10% / 0.6); border: 1px solid hsl(38, 92%, 55% / 0.25); color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; outline: none;
+}
+.recipe-input-8:focus { border-color: hsl(38, 92%, 60%); box-shadow: 0 0 0 4px hsl(38, 92%, 55% / 0.15); }
+.recipe-input-8::placeholder { color: rgba(255, 255, 255, 0.35); }
+.recipe-input-9 {
+  width: 100%; padding: 12px 16px; border-radius: 12px; font-size: 0.92rem;
+  background: hsl(239, 20%, 10% / 0.6); border: 1px solid hsl(239, 84%, 55% / 0.25); color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; outline: none;
+}
+.recipe-input-9:focus { border-color: hsl(239, 84%, 60%); box-shadow: 0 0 0 4px hsl(239, 84%, 55% / 0.15); }
+.recipe-input-9::placeholder { color: rgba(255, 255, 255, 0.35); }
+.recipe-input-10 {
+  width: 100%; padding: 12px 16px; border-radius: 12px; font-size: 0.92rem;
+  background: hsl(160, 20%, 10% / 0.6); border: 1px solid hsl(160, 84%, 55% / 0.25); color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; outline: none;
+}
+.recipe-input-10:focus { border-color: hsl(160, 84%, 60%); box-shadow: 0 0 0 4px hsl(160, 84%, 55% / 0.15); }
+.recipe-input-10::placeholder { color: rgba(255, 255, 255, 0.35); }
+.recipe-input-11 {
+  width: 100%; padding: 12px 16px; border-radius: 12px; font-size: 0.92rem;
+  background: hsl(174, 20%, 10% / 0.6); border: 1px solid hsl(174, 72%, 55% / 0.25); color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; outline: none;
+}
+.recipe-input-11:focus { border-color: hsl(174, 72%, 60%); box-shadow: 0 0 0 4px hsl(174, 72%, 55% / 0.15); }
+.recipe-input-11::placeholder { color: rgba(255, 255, 255, 0.35); }
+.recipe-input-12 {
+  width: 100%; padding: 12px 16px; border-radius: 12px; font-size: 0.92rem;
+  background: hsl(24, 20%, 10% / 0.6); border: 1px solid hsl(24, 94%, 55% / 0.25); color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; outline: none;
+}
+.recipe-input-12:focus { border-color: hsl(24, 94%, 60%); box-shadow: 0 0 0 4px hsl(24, 94%, 55% / 0.15); }
+.recipe-input-12::placeholder { color: rgba(255, 255, 255, 0.35); }
+
+/* ---- Списки (recipe-list) ---- */
+.recipe-list-1 { display: flex; flex-direction: column; gap: 5px; }
+.recipe-list-1 > li {
+  display: flex; align-items: center; gap: 12px; padding: 12px 16px;
+  border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.86rem; transition: all 0.25s ease;
+}
+.recipe-list-1 > li:hover { background: hsl(189, 94%, 55% / 0.08); border-color: hsl(189, 94%, 55% / 0.3); transform: translateX(4px); }
+.recipe-list-2 { display: flex; flex-direction: column; gap: 6px; }
+.recipe-list-2 > li {
+  display: flex; align-items: center; gap: 12px; padding: 14px 16px;
+  border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.86rem; transition: all 0.25s ease;
+}
+.recipe-list-2 > li:hover { background: hsl(84, 81%, 55% / 0.08); border-color: hsl(84, 81%, 55% / 0.3); transform: translateX(4px); }
+.recipe-list-3 { display: flex; flex-direction: column; gap: 7px; }
+.recipe-list-3 > li {
+  display: flex; align-items: center; gap: 12px; padding: 16px 16px;
+  border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.86rem; transition: all 0.25s ease;
+}
+.recipe-list-3 > li:hover { background: hsl(262, 83%, 55% / 0.08); border-color: hsl(262, 83%, 55% / 0.3); transform: translateX(4px); }
+.recipe-list-4 { display: flex; flex-direction: column; gap: 8px; }
+.recipe-list-4 > li {
+  display: flex; align-items: center; gap: 12px; padding: 18px 16px;
+  border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.86rem; transition: all 0.25s ease;
+}
+.recipe-list-4 > li:hover { background: hsl(350, 89%, 55% / 0.08); border-color: hsl(350, 89%, 55% / 0.3); transform: translateX(4px); }
+.recipe-list-5 { display: flex; flex-direction: column; gap: 9px; }
+.recipe-list-5 > li {
+  display: flex; align-items: center; gap: 12px; padding: 10px 16px;
+  border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.86rem; transition: all 0.25s ease;
+}
+.recipe-list-5 > li:hover { background: hsl(45, 93%, 55% / 0.08); border-color: hsl(45, 93%, 55% / 0.3); transform: translateX(4px); }
+.recipe-list-6 { display: flex; flex-direction: column; gap: 10px; }
+.recipe-list-6 > li {
+  display: flex; align-items: center; gap: 12px; padding: 12px 16px;
+  border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.86rem; transition: all 0.25s ease;
+}
+.recipe-list-6 > li:hover { background: hsl(199, 89%, 55% / 0.08); border-color: hsl(199, 89%, 55% / 0.3); transform: translateX(4px); }
+.recipe-list-7 { display: flex; flex-direction: column; gap: 11px; }
+.recipe-list-7 > li {
+  display: flex; align-items: center; gap: 12px; padding: 14px 16px;
+  border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.86rem; transition: all 0.25s ease;
+}
+.recipe-list-7 > li:hover { background: hsl(345, 85%, 55% / 0.08); border-color: hsl(345, 85%, 55% / 0.3); transform: translateX(4px); }
+.recipe-list-8 { display: flex; flex-direction: column; gap: 12px; }
+.recipe-list-8 > li {
+  display: flex; align-items: center; gap: 12px; padding: 16px 16px;
+  border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.86rem; transition: all 0.25s ease;
+}
+.recipe-list-8 > li:hover { background: hsl(38, 92%, 55% / 0.08); border-color: hsl(38, 92%, 55% / 0.3); transform: translateX(4px); }
+.recipe-list-9 { display: flex; flex-direction: column; gap: 13px; }
+.recipe-list-9 > li {
+  display: flex; align-items: center; gap: 12px; padding: 18px 16px;
+  border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.86rem; transition: all 0.25s ease;
+}
+.recipe-list-9 > li:hover { background: hsl(239, 84%, 55% / 0.08); border-color: hsl(239, 84%, 55% / 0.3); transform: translateX(4px); }
+.recipe-list-10 { display: flex; flex-direction: column; gap: 14px; }
+.recipe-list-10 > li {
+  display: flex; align-items: center; gap: 12px; padding: 10px 16px;
+  border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.86rem; transition: all 0.25s ease;
+}
+.recipe-list-10 > li:hover { background: hsl(160, 84%, 55% / 0.08); border-color: hsl(160, 84%, 55% / 0.3); transform: translateX(4px); }
+.recipe-list-11 { display: flex; flex-direction: column; gap: 15px; }
+.recipe-list-11 > li {
+  display: flex; align-items: center; gap: 12px; padding: 12px 16px;
+  border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.86rem; transition: all 0.25s ease;
+}
+.recipe-list-11 > li:hover { background: hsl(174, 72%, 55% / 0.08); border-color: hsl(174, 72%, 55% / 0.3); transform: translateX(4px); }
+.recipe-list-12 { display: flex; flex-direction: column; gap: 16px; }
+.recipe-list-12 > li {
+  display: flex; align-items: center; gap: 12px; padding: 14px 16px;
+  border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.86rem; transition: all 0.25s ease;
+}
+.recipe-list-12 > li:hover { background: hsl(24, 94%, 55% / 0.08); border-color: hsl(24, 94%, 55% / 0.3); transform: translateX(4px); }
+.recipe-list-13 { display: flex; flex-direction: column; gap: 17px; }
+.recipe-list-13 > li {
+  display: flex; align-items: center; gap: 12px; padding: 16px 16px;
+  border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.86rem; transition: all 0.25s ease;
+}
+.recipe-list-13 > li:hover { background: hsl(189, 94%, 55% / 0.08); border-color: hsl(189, 94%, 55% / 0.3); transform: translateX(4px); }
+.recipe-list-14 { display: flex; flex-direction: column; gap: 18px; }
+.recipe-list-14 > li {
+  display: flex; align-items: center; gap: 12px; padding: 18px 16px;
+  border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.86rem; transition: all 0.25s ease;
+}
+.recipe-list-14 > li:hover { background: hsl(84, 81%, 55% / 0.08); border-color: hsl(84, 81%, 55% / 0.3); transform: translateX(4px); }
+.recipe-list-15 { display: flex; flex-direction: column; gap: 19px; }
+.recipe-list-15 > li {
+  display: flex; align-items: center; gap: 12px; padding: 10px 16px;
+  border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.86rem; transition: all 0.25s ease;
+}
+.recipe-list-15 > li:hover { background: hsl(262, 83%, 55% / 0.08); border-color: hsl(262, 83%, 55% / 0.3); transform: translateX(4px); }
+.recipe-list-16 { display: flex; flex-direction: column; gap: 20px; }
+.recipe-list-16 > li {
+  display: flex; align-items: center; gap: 12px; padding: 12px 16px;
+  border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.86rem; transition: all 0.25s ease;
+}
+.recipe-list-16 > li:hover { background: hsl(350, 89%, 55% / 0.08); border-color: hsl(350, 89%, 55% / 0.3); transform: translateX(4px); }
+
+/* ---- Стат-чипы (recipe-stat) ---- */
+.recipe-stat-1 {
+  display: flex; flex-direction: column; gap: 4px; padding: 16px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-1 b { font-size: 1.24rem; color: hsl(189, 94%, 75%); }
+.recipe-stat-1 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-2 {
+  display: flex; flex-direction: column; gap: 4px; padding: 18px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-2 b { font-size: 1.28rem; color: hsl(84, 81%, 75%); }
+.recipe-stat-2 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-3 {
+  display: flex; flex-direction: column; gap: 4px; padding: 20px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-3 b { font-size: 1.3199999999999998rem; color: hsl(262, 83%, 75%); }
+.recipe-stat-3 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-4 {
+  display: flex; flex-direction: column; gap: 4px; padding: 14px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-4 b { font-size: 1.3599999999999999rem; color: hsl(350, 89%, 75%); }
+.recipe-stat-4 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-5 {
+  display: flex; flex-direction: column; gap: 4px; padding: 16px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-5 b { font-size: 1.4rem; color: hsl(45, 93%, 75%); }
+.recipe-stat-5 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-6 {
+  display: flex; flex-direction: column; gap: 4px; padding: 18px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-6 b { font-size: 1.44rem; color: hsl(199, 89%, 75%); }
+.recipe-stat-6 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-7 {
+  display: flex; flex-direction: column; gap: 4px; padding: 20px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-7 b { font-size: 1.48rem; color: hsl(345, 85%, 75%); }
+.recipe-stat-7 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-8 {
+  display: flex; flex-direction: column; gap: 4px; padding: 14px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-8 b { font-size: 1.52rem; color: hsl(38, 92%, 75%); }
+.recipe-stat-8 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-9 {
+  display: flex; flex-direction: column; gap: 4px; padding: 16px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-9 b { font-size: 1.56rem; color: hsl(239, 84%, 75%); }
+.recipe-stat-9 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-10 {
+  display: flex; flex-direction: column; gap: 4px; padding: 18px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-10 b { font-size: 1.6rem; color: hsl(160, 84%, 75%); }
+.recipe-stat-10 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-11 {
+  display: flex; flex-direction: column; gap: 4px; padding: 20px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-11 b { font-size: 1.64rem; color: hsl(174, 72%, 75%); }
+.recipe-stat-11 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-12 {
+  display: flex; flex-direction: column; gap: 4px; padding: 14px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-12 b { font-size: 1.68rem; color: hsl(24, 94%, 75%); }
+.recipe-stat-12 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-13 {
+  display: flex; flex-direction: column; gap: 4px; padding: 16px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-13 b { font-size: 1.72rem; color: hsl(189, 94%, 75%); }
+.recipe-stat-13 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-14 {
+  display: flex; flex-direction: column; gap: 4px; padding: 18px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-14 b { font-size: 1.76rem; color: hsl(84, 81%, 75%); }
+.recipe-stat-14 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-15 {
+  display: flex; flex-direction: column; gap: 4px; padding: 20px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-15 b { font-size: 1.7999999999999998rem; color: hsl(262, 83%, 75%); }
+.recipe-stat-15 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-16 {
+  display: flex; flex-direction: column; gap: 4px; padding: 14px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-16 b { font-size: 1.8399999999999999rem; color: hsl(350, 89%, 75%); }
+.recipe-stat-16 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-17 {
+  display: flex; flex-direction: column; gap: 4px; padding: 16px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-17 b { font-size: 1.88rem; color: hsl(45, 93%, 75%); }
+.recipe-stat-17 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-18 {
+  display: flex; flex-direction: column; gap: 4px; padding: 18px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-18 b { font-size: 1.92rem; color: hsl(199, 89%, 75%); }
+.recipe-stat-18 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-19 {
+  display: flex; flex-direction: column; gap: 4px; padding: 20px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-19 b { font-size: 1.96rem; color: hsl(345, 85%, 75%); }
+.recipe-stat-19 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-20 {
+  display: flex; flex-direction: column; gap: 4px; padding: 14px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-20 b { font-size: 2rem; color: hsl(38, 92%, 75%); }
+.recipe-stat-20 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-21 {
+  display: flex; flex-direction: column; gap: 4px; padding: 16px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-21 b { font-size: 2.04rem; color: hsl(239, 84%, 75%); }
+.recipe-stat-21 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-22 {
+  display: flex; flex-direction: column; gap: 4px; padding: 18px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-22 b { font-size: 2.08rem; color: hsl(160, 84%, 75%); }
+.recipe-stat-22 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-23 {
+  display: flex; flex-direction: column; gap: 4px; padding: 20px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-23 b { font-size: 2.12rem; color: hsl(174, 72%, 75%); }
+.recipe-stat-23 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.recipe-stat-24 {
+  display: flex; flex-direction: column; gap: 4px; padding: 14px; text-align: center;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.recipe-stat-24 b { font-size: 2.16rem; color: hsl(24, 94%, 75%); }
+.recipe-stat-24 span { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+
+/* ---- Кастомные скроллбары (recipe-scrollbar) ---- */
+.recipe-scrollbar-1 { overflow-y: auto; scrollbar-width: thin; scrollbar-color: hsl(189, 94%, 55% / 0.6) transparent; }
+.recipe-scrollbar-1::-webkit-scrollbar { width: 7px; }
+.recipe-scrollbar-1::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 7px; }
+.recipe-scrollbar-1::-webkit-scrollbar-thumb { background: hsl(189, 94%, 50% / 0.55); border-radius: 7px; }
+.recipe-scrollbar-1::-webkit-scrollbar-thumb:hover { background: hsl(189, 94%, 60%); }
+.recipe-scrollbar-2 { overflow-y: auto; scrollbar-width: thin; scrollbar-color: hsl(84, 81%, 55% / 0.6) transparent; }
+.recipe-scrollbar-2::-webkit-scrollbar { width: 8px; }
+.recipe-scrollbar-2::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 8px; }
+.recipe-scrollbar-2::-webkit-scrollbar-thumb { background: hsl(84, 81%, 50% / 0.55); border-radius: 8px; }
+.recipe-scrollbar-2::-webkit-scrollbar-thumb:hover { background: hsl(84, 81%, 60%); }
+.recipe-scrollbar-3 { overflow-y: auto; scrollbar-width: thin; scrollbar-color: hsl(262, 83%, 55% / 0.6) transparent; }
+.recipe-scrollbar-3::-webkit-scrollbar { width: 9px; }
+.recipe-scrollbar-3::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 9px; }
+.recipe-scrollbar-3::-webkit-scrollbar-thumb { background: hsl(262, 83%, 50% / 0.55); border-radius: 9px; }
+.recipe-scrollbar-3::-webkit-scrollbar-thumb:hover { background: hsl(262, 83%, 60%); }
+.recipe-scrollbar-4 { overflow-y: auto; scrollbar-width: thin; scrollbar-color: hsl(350, 89%, 55% / 0.6) transparent; }
+.recipe-scrollbar-4::-webkit-scrollbar { width: 10px; }
+.recipe-scrollbar-4::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 10px; }
+.recipe-scrollbar-4::-webkit-scrollbar-thumb { background: hsl(350, 89%, 50% / 0.55); border-radius: 10px; }
+.recipe-scrollbar-4::-webkit-scrollbar-thumb:hover { background: hsl(350, 89%, 60%); }
+.recipe-scrollbar-5 { overflow-y: auto; scrollbar-width: thin; scrollbar-color: hsl(45, 93%, 55% / 0.6) transparent; }
+.recipe-scrollbar-5::-webkit-scrollbar { width: 11px; }
+.recipe-scrollbar-5::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 11px; }
+.recipe-scrollbar-5::-webkit-scrollbar-thumb { background: hsl(45, 93%, 50% / 0.55); border-radius: 11px; }
+.recipe-scrollbar-5::-webkit-scrollbar-thumb:hover { background: hsl(45, 93%, 60%); }
+.recipe-scrollbar-6 { overflow-y: auto; scrollbar-width: thin; scrollbar-color: hsl(199, 89%, 55% / 0.6) transparent; }
+.recipe-scrollbar-6::-webkit-scrollbar { width: 12px; }
+.recipe-scrollbar-6::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 12px; }
+.recipe-scrollbar-6::-webkit-scrollbar-thumb { background: hsl(199, 89%, 50% / 0.55); border-radius: 12px; }
+.recipe-scrollbar-6::-webkit-scrollbar-thumb:hover { background: hsl(199, 89%, 60%); }
+.recipe-scrollbar-7 { overflow-y: auto; scrollbar-width: thin; scrollbar-color: hsl(345, 85%, 55% / 0.6) transparent; }
+.recipe-scrollbar-7::-webkit-scrollbar { width: 13px; }
+.recipe-scrollbar-7::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 13px; }
+.recipe-scrollbar-7::-webkit-scrollbar-thumb { background: hsl(345, 85%, 50% / 0.55); border-radius: 13px; }
+.recipe-scrollbar-7::-webkit-scrollbar-thumb:hover { background: hsl(345, 85%, 60%); }
+.recipe-scrollbar-8 { overflow-y: auto; scrollbar-width: thin; scrollbar-color: hsl(38, 92%, 55% / 0.6) transparent; }
+.recipe-scrollbar-8::-webkit-scrollbar { width: 14px; }
+.recipe-scrollbar-8::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 14px; }
+.recipe-scrollbar-8::-webkit-scrollbar-thumb { background: hsl(38, 92%, 50% / 0.55); border-radius: 14px; }
+.recipe-scrollbar-8::-webkit-scrollbar-thumb:hover { background: hsl(38, 92%, 60%); }
+.recipe-scrollbar-9 { overflow-y: auto; scrollbar-width: thin; scrollbar-color: hsl(239, 84%, 55% / 0.6) transparent; }
+.recipe-scrollbar-9::-webkit-scrollbar { width: 15px; }
+.recipe-scrollbar-9::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 15px; }
+.recipe-scrollbar-9::-webkit-scrollbar-thumb { background: hsl(239, 84%, 50% / 0.55); border-radius: 15px; }
+.recipe-scrollbar-9::-webkit-scrollbar-thumb:hover { background: hsl(239, 84%, 60%); }
+.recipe-scrollbar-10 { overflow-y: auto; scrollbar-width: thin; scrollbar-color: hsl(160, 84%, 55% / 0.6) transparent; }
+.recipe-scrollbar-10::-webkit-scrollbar { width: 16px; }
+.recipe-scrollbar-10::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 16px; }
+.recipe-scrollbar-10::-webkit-scrollbar-thumb { background: hsl(160, 84%, 50% / 0.55); border-radius: 16px; }
+.recipe-scrollbar-10::-webkit-scrollbar-thumb:hover { background: hsl(160, 84%, 60%); }
+.recipe-scrollbar-11 { overflow-y: auto; scrollbar-width: thin; scrollbar-color: hsl(174, 72%, 55% / 0.6) transparent; }
+.recipe-scrollbar-11::-webkit-scrollbar { width: 17px; }
+.recipe-scrollbar-11::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 17px; }
+.recipe-scrollbar-11::-webkit-scrollbar-thumb { background: hsl(174, 72%, 50% / 0.55); border-radius: 17px; }
+.recipe-scrollbar-11::-webkit-scrollbar-thumb:hover { background: hsl(174, 72%, 60%); }
+.recipe-scrollbar-12 { overflow-y: auto; scrollbar-width: thin; scrollbar-color: hsl(24, 94%, 55% / 0.6) transparent; }
+.recipe-scrollbar-12::-webkit-scrollbar { width: 18px; }
+.recipe-scrollbar-12::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 18px; }
+.recipe-scrollbar-12::-webkit-scrollbar-thumb { background: hsl(24, 94%, 50% / 0.55); border-radius: 18px; }
+.recipe-scrollbar-12::-webkit-scrollbar-thumb:hover { background: hsl(24, 94%, 60%); }
+.recipe-scrollbar-13 { overflow-y: auto; scrollbar-width: thin; scrollbar-color: hsl(189, 94%, 55% / 0.6) transparent; }
+.recipe-scrollbar-13::-webkit-scrollbar { width: 19px; }
+.recipe-scrollbar-13::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 19px; }
+.recipe-scrollbar-13::-webkit-scrollbar-thumb { background: hsl(189, 94%, 50% / 0.55); border-radius: 19px; }
+.recipe-scrollbar-13::-webkit-scrollbar-thumb:hover { background: hsl(189, 94%, 60%); }
+.recipe-scrollbar-14 { overflow-y: auto; scrollbar-width: thin; scrollbar-color: hsl(84, 81%, 55% / 0.6) transparent; }
+.recipe-scrollbar-14::-webkit-scrollbar { width: 20px; }
+.recipe-scrollbar-14::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 20px; }
+.recipe-scrollbar-14::-webkit-scrollbar-thumb { background: hsl(84, 81%, 50% / 0.55); border-radius: 20px; }
+.recipe-scrollbar-14::-webkit-scrollbar-thumb:hover { background: hsl(84, 81%, 60%); }
+.recipe-scrollbar-15 { overflow-y: auto; scrollbar-width: thin; scrollbar-color: hsl(262, 83%, 55% / 0.6) transparent; }
+.recipe-scrollbar-15::-webkit-scrollbar { width: 21px; }
+.recipe-scrollbar-15::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 21px; }
+.recipe-scrollbar-15::-webkit-scrollbar-thumb { background: hsl(262, 83%, 50% / 0.55); border-radius: 21px; }
+.recipe-scrollbar-15::-webkit-scrollbar-thumb:hover { background: hsl(262, 83%, 60%); }
+.recipe-scrollbar-16 { overflow-y: auto; scrollbar-width: thin; scrollbar-color: hsl(350, 89%, 55% / 0.6) transparent; }
+.recipe-scrollbar-16::-webkit-scrollbar { width: 22px; }
+.recipe-scrollbar-16::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 22px; }
+.recipe-scrollbar-16::-webkit-scrollbar-thumb { background: hsl(350, 89%, 50% / 0.55); border-radius: 22px; }
+.recipe-scrollbar-16::-webkit-scrollbar-thumb:hover { background: hsl(350, 89%, 60%); }
+
+/* ---- Навбары (recipe-nav) ---- */
+.recipe-nav-1 {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 24px;
+  background: rgba(8, 8, 13, 0.58); backdrop-filter: blur(15px);
+  border-bottom: 1px solid hsl(189, 94%, 55% / 0.10);
+  position: sticky; top: 0; z-index: 100;
+}
+.recipe-nav-1 a { padding: 8px 14px; border-radius: 9999px; font-size: 0.86rem; color: rgba(255, 255, 255, 0.7); transition: all 0.2s ease; }
+.recipe-nav-1 a:hover { color: hsl(189, 94%, 80%); background: hsl(189, 94%, 55% / 0.1); }
+.recipe-nav-2 {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 24px;
+  background: rgba(8, 8, 13, 0.61); backdrop-filter: blur(16px);
+  border-bottom: 1px solid hsl(84, 81%, 55% / 0.11);
+  position: sticky; top: 0; z-index: 100;
+}
+.recipe-nav-2 a { padding: 8px 14px; border-radius: 9999px; font-size: 0.86rem; color: rgba(255, 255, 255, 0.7); transition: all 0.2s ease; }
+.recipe-nav-2 a:hover { color: hsl(84, 81%, 80%); background: hsl(84, 81%, 55% / 0.1); }
+.recipe-nav-3 {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 24px;
+  background: rgba(8, 8, 13, 0.64); backdrop-filter: blur(17px);
+  border-bottom: 1px solid hsl(262, 83%, 55% / 0.13);
+  position: sticky; top: 0; z-index: 100;
+}
+.recipe-nav-3 a { padding: 8px 14px; border-radius: 9999px; font-size: 0.86rem; color: rgba(255, 255, 255, 0.7); transition: all 0.2s ease; }
+.recipe-nav-3 a:hover { color: hsl(262, 83%, 80%); background: hsl(262, 83%, 55% / 0.1); }
+.recipe-nav-4 {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 24px;
+  background: rgba(8, 8, 13, 0.67); backdrop-filter: blur(18px);
+  border-bottom: 1px solid hsl(350, 89%, 55% / 0.14);
+  position: sticky; top: 0; z-index: 100;
+}
+.recipe-nav-4 a { padding: 8px 14px; border-radius: 9999px; font-size: 0.86rem; color: rgba(255, 255, 255, 0.7); transition: all 0.2s ease; }
+.recipe-nav-4 a:hover { color: hsl(350, 89%, 80%); background: hsl(350, 89%, 55% / 0.1); }
+.recipe-nav-5 {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 24px;
+  background: rgba(8, 8, 13, 0.70); backdrop-filter: blur(19px);
+  border-bottom: 1px solid hsl(45, 93%, 55% / 0.15);
+  position: sticky; top: 0; z-index: 100;
+}
+.recipe-nav-5 a { padding: 8px 14px; border-radius: 9999px; font-size: 0.86rem; color: rgba(255, 255, 255, 0.7); transition: all 0.2s ease; }
+.recipe-nav-5 a:hover { color: hsl(45, 93%, 80%); background: hsl(45, 93%, 55% / 0.1); }
+.recipe-nav-6 {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 24px;
+  background: rgba(8, 8, 13, 0.73); backdrop-filter: blur(20px);
+  border-bottom: 1px solid hsl(199, 89%, 55% / 0.17);
+  position: sticky; top: 0; z-index: 100;
+}
+.recipe-nav-6 a { padding: 8px 14px; border-radius: 9999px; font-size: 0.86rem; color: rgba(255, 255, 255, 0.7); transition: all 0.2s ease; }
+.recipe-nav-6 a:hover { color: hsl(199, 89%, 80%); background: hsl(199, 89%, 55% / 0.1); }
+.recipe-nav-7 {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 24px;
+  background: rgba(8, 8, 13, 0.76); backdrop-filter: blur(21px);
+  border-bottom: 1px solid hsl(345, 85%, 55% / 0.18);
+  position: sticky; top: 0; z-index: 100;
+}
+.recipe-nav-7 a { padding: 8px 14px; border-radius: 9999px; font-size: 0.86rem; color: rgba(255, 255, 255, 0.7); transition: all 0.2s ease; }
+.recipe-nav-7 a:hover { color: hsl(345, 85%, 80%); background: hsl(345, 85%, 55% / 0.1); }
+.recipe-nav-8 {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 24px;
+  background: rgba(8, 8, 13, 0.79); backdrop-filter: blur(22px);
+  border-bottom: 1px solid hsl(38, 92%, 55% / 0.20);
+  position: sticky; top: 0; z-index: 100;
+}
+.recipe-nav-8 a { padding: 8px 14px; border-radius: 9999px; font-size: 0.86rem; color: rgba(255, 255, 255, 0.7); transition: all 0.2s ease; }
+.recipe-nav-8 a:hover { color: hsl(38, 92%, 80%); background: hsl(38, 92%, 55% / 0.1); }
+.recipe-nav-9 {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 24px;
+  background: rgba(8, 8, 13, 0.82); backdrop-filter: blur(23px);
+  border-bottom: 1px solid hsl(239, 84%, 55% / 0.22);
+  position: sticky; top: 0; z-index: 100;
+}
+.recipe-nav-9 a { padding: 8px 14px; border-radius: 9999px; font-size: 0.86rem; color: rgba(255, 255, 255, 0.7); transition: all 0.2s ease; }
+.recipe-nav-9 a:hover { color: hsl(239, 84%, 80%); background: hsl(239, 84%, 55% / 0.1); }
+.recipe-nav-10 {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 24px;
+  background: rgba(8, 8, 13, 0.85); backdrop-filter: blur(24px);
+  border-bottom: 1px solid hsl(160, 84%, 55% / 0.23);
+  position: sticky; top: 0; z-index: 100;
+}
+.recipe-nav-10 a { padding: 8px 14px; border-radius: 9999px; font-size: 0.86rem; color: rgba(255, 255, 255, 0.7); transition: all 0.2s ease; }
+.recipe-nav-10 a:hover { color: hsl(160, 84%, 80%); background: hsl(160, 84%, 55% / 0.1); }
+.recipe-nav-11 {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 24px;
+  background: rgba(8, 8, 13, 0.88); backdrop-filter: blur(25px);
+  border-bottom: 1px solid hsl(174, 72%, 55% / 0.24);
+  position: sticky; top: 0; z-index: 100;
+}
+.recipe-nav-11 a { padding: 8px 14px; border-radius: 9999px; font-size: 0.86rem; color: rgba(255, 255, 255, 0.7); transition: all 0.2s ease; }
+.recipe-nav-11 a:hover { color: hsl(174, 72%, 80%); background: hsl(174, 72%, 55% / 0.1); }
+.recipe-nav-12 {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 24px;
+  background: rgba(8, 8, 13, 0.91); backdrop-filter: blur(26px);
+  border-bottom: 1px solid hsl(24, 94%, 55% / 0.26);
+  position: sticky; top: 0; z-index: 100;
+}
+.recipe-nav-12 a { padding: 8px 14px; border-radius: 9999px; font-size: 0.86rem; color: rgba(255, 255, 255, 0.7); transition: all 0.2s ease; }
+.recipe-nav-12 a:hover { color: hsl(24, 94%, 80%); background: hsl(24, 94%, 55% / 0.1); }
+
+/* ---- Hero-блоки (recipe-hero) ---- */
+.recipe-hero-1 {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 15px;
+  min-height: 63vh; padding: 48px 24px; text-align: center; overflow: hidden;
+  background: radial-gradient(ellipse at 25% 30%, hsl(189, 94%, 50% / 0.16), transparent 55%),
+    radial-gradient(ellipse at 77% 70%, hsl(249, 94%, 50% / 0.12), transparent 55%);
+}
+.recipe-hero-2 {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+  min-height: 66vh; padding: 48px 24px; text-align: center; overflow: hidden;
+  background: radial-gradient(ellipse at 30% 30%, hsl(84, 81%, 50% / 0.16), transparent 55%),
+    radial-gradient(ellipse at 74% 70%, hsl(144, 81%, 50% / 0.12), transparent 55%);
+}
+.recipe-hero-3 {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 17px;
+  min-height: 69vh; padding: 48px 24px; text-align: center; overflow: hidden;
+  background: radial-gradient(ellipse at 35% 30%, hsl(262, 83%, 50% / 0.16), transparent 55%),
+    radial-gradient(ellipse at 71% 70%, hsl(322, 83%, 50% / 0.12), transparent 55%);
+}
+.recipe-hero-4 {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+  min-height: 72vh; padding: 48px 24px; text-align: center; overflow: hidden;
+  background: radial-gradient(ellipse at 40% 30%, hsl(350, 89%, 50% / 0.16), transparent 55%),
+    radial-gradient(ellipse at 68% 70%, hsl(410, 89%, 50% / 0.12), transparent 55%);
+}
+.recipe-hero-5 {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 19px;
+  min-height: 75vh; padding: 48px 24px; text-align: center; overflow: hidden;
+  background: radial-gradient(ellipse at 45% 30%, hsl(45, 93%, 50% / 0.16), transparent 55%),
+    radial-gradient(ellipse at 65% 70%, hsl(105, 93%, 50% / 0.12), transparent 55%);
+}
+.recipe-hero-6 {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px;
+  min-height: 78vh; padding: 48px 24px; text-align: center; overflow: hidden;
+  background: radial-gradient(ellipse at 50% 30%, hsl(199, 89%, 50% / 0.16), transparent 55%),
+    radial-gradient(ellipse at 62% 70%, hsl(259, 89%, 50% / 0.12), transparent 55%);
+}
+.recipe-hero-7 {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 21px;
+  min-height: 81vh; padding: 48px 24px; text-align: center; overflow: hidden;
+  background: radial-gradient(ellipse at 55% 30%, hsl(345, 85%, 50% / 0.16), transparent 55%),
+    radial-gradient(ellipse at 59% 70%, hsl(405, 85%, 50% / 0.12), transparent 55%);
+}
+.recipe-hero-8 {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px;
+  min-height: 84vh; padding: 48px 24px; text-align: center; overflow: hidden;
+  background: radial-gradient(ellipse at 60% 30%, hsl(38, 92%, 50% / 0.16), transparent 55%),
+    radial-gradient(ellipse at 56% 70%, hsl(98, 92%, 50% / 0.12), transparent 55%);
+}
+.recipe-hero-9 {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 23px;
+  min-height: 87vh; padding: 48px 24px; text-align: center; overflow: hidden;
+  background: radial-gradient(ellipse at 65% 30%, hsl(239, 84%, 50% / 0.16), transparent 55%),
+    radial-gradient(ellipse at 53% 70%, hsl(299, 84%, 50% / 0.12), transparent 55%);
+}
+.recipe-hero-10 {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px;
+  min-height: 90vh; padding: 48px 24px; text-align: center; overflow: hidden;
+  background: radial-gradient(ellipse at 70% 30%, hsl(160, 84%, 50% / 0.16), transparent 55%),
+    radial-gradient(ellipse at 50% 70%, hsl(220, 84%, 50% / 0.12), transparent 55%);
+}
+.recipe-hero-11 {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 25px;
+  min-height: 93vh; padding: 48px 24px; text-align: center; overflow: hidden;
+  background: radial-gradient(ellipse at 75% 30%, hsl(174, 72%, 50% / 0.16), transparent 55%),
+    radial-gradient(ellipse at 47% 70%, hsl(234, 72%, 50% / 0.12), transparent 55%);
+}
+.recipe-hero-12 {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px;
+  min-height: 96vh; padding: 48px 24px; text-align: center; overflow: hidden;
+  background: radial-gradient(ellipse at 80% 30%, hsl(24, 94%, 50% / 0.16), transparent 55%),
+    radial-gradient(ellipse at 44% 70%, hsl(84, 94%, 50% / 0.12), transparent 55%);
+}
+
+/* ---- Поповеры (recipe-popover) ---- */
+.recipe-popover-1 {
+  position: absolute; padding: 15px; border-radius: 16px; background: rgba(18, 18, 26, 0.95);
+  border: 1px solid hsl(189, 94%, 55% / 0.3); box-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(18px); z-index: 80; animation: fade-up-5 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.recipe-popover-2 {
+  position: absolute; padding: 16px; border-radius: 16px; background: rgba(18, 18, 26, 0.95);
+  border: 1px solid hsl(84, 81%, 55% / 0.3); box-shadow: 0 4px 8px -2px rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(18px); z-index: 80; animation: fade-up-5 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.recipe-popover-3 {
+  position: absolute; padding: 17px; border-radius: 16px; background: rgba(18, 18, 26, 0.95);
+  border: 1px solid hsl(262, 83%, 55% / 0.3); box-shadow: 0 6px 12px -3px rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(18px); z-index: 80; animation: fade-up-5 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.recipe-popover-4 {
+  position: absolute; padding: 18px; border-radius: 16px; background: rgba(18, 18, 26, 0.95);
+  border: 1px solid hsl(350, 89%, 55% / 0.3); box-shadow: 0 8px 16px -4px rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(18px); z-index: 80; animation: fade-up-5 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.recipe-popover-5 {
+  position: absolute; padding: 19px; border-radius: 16px; background: rgba(18, 18, 26, 0.95);
+  border: 1px solid hsl(45, 93%, 55% / 0.3); box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(18px); z-index: 80; animation: fade-up-5 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.recipe-popover-6 {
+  position: absolute; padding: 20px; border-radius: 16px; background: rgba(18, 18, 26, 0.95);
+  border: 1px solid hsl(199, 89%, 55% / 0.3); box-shadow: 0 12px 24px -6px rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(18px); z-index: 80; animation: fade-up-5 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.recipe-popover-7 {
+  position: absolute; padding: 21px; border-radius: 16px; background: rgba(18, 18, 26, 0.95);
+  border: 1px solid hsl(345, 85%, 55% / 0.3); box-shadow: 0 14px 28px -7px rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(18px); z-index: 80; animation: fade-up-5 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.recipe-popover-8 {
+  position: absolute; padding: 22px; border-radius: 16px; background: rgba(18, 18, 26, 0.95);
+  border: 1px solid hsl(38, 92%, 55% / 0.3); box-shadow: 0 16px 32px -8px rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(18px); z-index: 80; animation: fade-up-5 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.recipe-popover-9 {
+  position: absolute; padding: 23px; border-radius: 16px; background: rgba(18, 18, 26, 0.95);
+  border: 1px solid hsl(239, 84%, 55% / 0.3); box-shadow: 0 18px 36px -9px rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(18px); z-index: 80; animation: fade-up-5 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.recipe-popover-10 {
+  position: absolute; padding: 24px; border-radius: 16px; background: rgba(18, 18, 26, 0.95);
+  border: 1px solid hsl(160, 84%, 55% / 0.3); box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(18px); z-index: 80; animation: fade-up-5 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.recipe-popover-11 {
+  position: absolute; padding: 25px; border-radius: 16px; background: rgba(18, 18, 26, 0.95);
+  border: 1px solid hsl(174, 72%, 55% / 0.3); box-shadow: 0 22px 44px -11px rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(18px); z-index: 80; animation: fade-up-5 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.recipe-popover-12 {
+  position: absolute; padding: 26px; border-radius: 16px; background: rgba(18, 18, 26, 0.95);
+  border: 1px solid hsl(24, 94%, 55% / 0.3); box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(18px); z-index: 80; animation: fade-up-5 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+/* ---- Сетки (recipe-grid) ---- */
+.recipe-grid-1 { display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 900px) { .recipe-grid-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .recipe-grid-1 { grid-template-columns: 1fr; } }
+.recipe-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 900px) { .recipe-grid-2 { grid-template-columns: repeat(1, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .recipe-grid-2 { grid-template-columns: 1fr; } }
+.recipe-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 900px) { .recipe-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .recipe-grid-3 { grid-template-columns: 1fr; } }
+.recipe-grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 900px) { .recipe-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .recipe-grid-4 { grid-template-columns: 1fr; } }
+.recipe-grid-5 { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; }
+@media (max-width: 900px) { .recipe-grid-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .recipe-grid-5 { grid-template-columns: 1fr; } }
+.recipe-grid-6 { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px; }
+@media (max-width: 900px) { .recipe-grid-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .recipe-grid-6 { grid-template-columns: 1fr; } }
+.recipe-grid-7 { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 22px; }
+@media (max-width: 900px) { .recipe-grid-7 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .recipe-grid-7 { grid-template-columns: 1fr; } }
+.recipe-grid-8 { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 24px; }
+@media (max-width: 900px) { .recipe-grid-8 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .recipe-grid-8 { grid-template-columns: 1fr; } }
+.recipe-grid-9 { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 26px; }
+@media (max-width: 900px) { .recipe-grid-9 { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .recipe-grid-9 { grid-template-columns: 1fr; } }
+.recipe-grid-10 { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 28px; }
+@media (max-width: 900px) { .recipe-grid-10 { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .recipe-grid-10 { grid-template-columns: 1fr; } }
+.recipe-grid-11 { display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 30px; }
+@media (max-width: 900px) { .recipe-grid-11 { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .recipe-grid-11 { grid-template-columns: 1fr; } }
+.recipe-grid-12 { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 32px; }
+@media (max-width: 900px) { .recipe-grid-12 { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .recipe-grid-12 { grid-template-columns: 1fr; } }
