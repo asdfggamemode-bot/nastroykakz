@@ -1,0 +1,1244 @@
+/* ============================================================
+   GEN/ANIMATION-LIBRARY — сгенерировано scripts/gen-css.mjs
+   Библиотека анимаций: утилиты + варианты keyframes
+   ============================================================ */
+
+/* ---- Animation utilities ---- */
+.anim-float { animation: float-8 4s ease-in-out infinite; }
+.anim-float-slow { animation: float-3 7s ease-in-out infinite; }
+.anim-float-fast { animation: float-18 2.6s ease-in-out infinite; }
+.anim-pulse { animation: pulse-6 2s ease-in-out infinite; }
+.anim-pulse-soft { animation: pulse-2 2.8s ease-in-out infinite; }
+.anim-spin { animation: spin-3 1.2s ease-in-out infinite; }
+.anim-spin-slow { animation: spin-1 6s ease-in-out infinite; }
+.anim-spin-rev { animation: spin-rev 3s ease-in-out infinite; }
+.anim-shake { animation: shake-4 0.5s ease-in-out infinite; }
+.anim-shake-hard { animation: shake-8 0.4s ease-in-out infinite; }
+.anim-bounce { animation: bounce-6 1.4s ease-in-out infinite; }
+.anim-bounce-sm { animation: bounce-2 1.8s ease-in-out infinite; }
+.anim-wobble { animation: wobble-2 1s ease-in-out infinite; }
+.anim-flip { animation: flip-2 0.8s ease-in-out infinite; }
+.anim-flip-x { animation: flip-x-2 0.8s ease-in-out infinite; }
+.anim-zoom-in { animation: zoom-in-4 0.4s ease-in-out infinite; }
+.anim-zoom-out { animation: zoom-out-4 0.4s ease-in-out infinite; }
+.anim-fade-in { animation: fade-in-5 0.5s ease-in-out infinite; }
+.anim-fade-in-up { animation: fade-up-5 0.6s ease-in-out infinite; }
+.anim-fade-in-down { animation: fade-down-5 0.6s ease-in-out infinite; }
+.anim-fade-in-left { animation: fade-left-5 0.6s ease-in-out infinite; }
+.anim-fade-in-right { animation: fade-right-5 0.6s ease-in-out infinite; }
+.anim-slide-up { animation: slide-up-4 0.5s ease-in-out infinite; }
+.anim-slide-down { animation: slide-down-4 0.5s ease-in-out infinite; }
+.anim-slide-left { animation: slide-left-4 0.5s ease-in-out infinite; }
+.anim-slide-right { animation: slide-right-4 0.5s ease-in-out infinite; }
+.anim-heartbeat { animation: heartbeat-1 1.4s ease-in-out infinite; }
+.anim-swing { animation: swing-2 1s ease-in-out infinite; }
+.anim-tada { animation: tada-1 1s ease-in-out infinite; }
+.anim-jello { animation: jello-1 1s ease-in-out infinite; }
+.anim-rubber { animation: rubber-2 1s ease-in-out infinite; }
+.anim-flash { animation: flash-2 1s ease-in-out infinite; }
+.anim-blink { animation: blink-2 1.1s ease-in-out infinite; }
+.anim-flicker { animation: flicker-2 3s ease-in-out infinite; }
+.anim-ripple { animation: ripple-2 1.6s ease-in-out infinite; }
+.anim-orbit { animation: orbit-2 3s ease-in-out infinite; }
+.anim-radar { animation: radar-2 3.4s ease-in-out infinite; }
+.anim-breathe { animation: breathe-2 4s ease-in-out infinite; }
+.anim-steam { animation: steam-2 1.8s ease-in-out infinite; }
+.anim-wave { animation: wave-2 10s ease-in-out infinite; }
+.anim-glitch { animation: glitch-3 1.2s ease-in-out infinite; }
+.anim-hue { animation: hue-1 8s ease-in-out infinite; }
+.anim-marquee { animation: marquee-2 28s ease-in-out infinite; }
+
+/* ---- Duration ---- */
+.dur-50 { animation-duration: 50ms; transition-duration: 50ms; }
+.dur-100 { animation-duration: 100ms; transition-duration: 100ms; }
+.dur-150 { animation-duration: 150ms; transition-duration: 150ms; }
+.dur-200 { animation-duration: 200ms; transition-duration: 200ms; }
+.dur-250 { animation-duration: 250ms; transition-duration: 250ms; }
+.dur-300 { animation-duration: 300ms; transition-duration: 300ms; }
+.dur-350 { animation-duration: 350ms; transition-duration: 350ms; }
+.dur-400 { animation-duration: 400ms; transition-duration: 400ms; }
+.dur-450 { animation-duration: 450ms; transition-duration: 450ms; }
+.dur-500 { animation-duration: 500ms; transition-duration: 500ms; }
+.dur-550 { animation-duration: 550ms; transition-duration: 550ms; }
+.dur-600 { animation-duration: 600ms; transition-duration: 600ms; }
+.dur-650 { animation-duration: 650ms; transition-duration: 650ms; }
+.dur-700 { animation-duration: 700ms; transition-duration: 700ms; }
+.dur-750 { animation-duration: 750ms; transition-duration: 750ms; }
+.dur-800 { animation-duration: 800ms; transition-duration: 800ms; }
+.dur-850 { animation-duration: 850ms; transition-duration: 850ms; }
+.dur-900 { animation-duration: 900ms; transition-duration: 900ms; }
+.dur-950 { animation-duration: 950ms; transition-duration: 950ms; }
+.dur-1000 { animation-duration: 1000ms; transition-duration: 1000ms; }
+.dur-1050 { animation-duration: 1050ms; transition-duration: 1050ms; }
+.dur-1100 { animation-duration: 1100ms; transition-duration: 1100ms; }
+.dur-1150 { animation-duration: 1150ms; transition-duration: 1150ms; }
+.dur-1200 { animation-duration: 1200ms; transition-duration: 1200ms; }
+.dur-1250 { animation-duration: 1250ms; transition-duration: 1250ms; }
+.dur-1300 { animation-duration: 1300ms; transition-duration: 1300ms; }
+.dur-1350 { animation-duration: 1350ms; transition-duration: 1350ms; }
+.dur-1400 { animation-duration: 1400ms; transition-duration: 1400ms; }
+.dur-1450 { animation-duration: 1450ms; transition-duration: 1450ms; }
+.dur-1500 { animation-duration: 1500ms; transition-duration: 1500ms; }
+.dur-1550 { animation-duration: 1550ms; transition-duration: 1550ms; }
+.dur-1600 { animation-duration: 1600ms; transition-duration: 1600ms; }
+.dur-1650 { animation-duration: 1650ms; transition-duration: 1650ms; }
+.dur-1700 { animation-duration: 1700ms; transition-duration: 1700ms; }
+.dur-1750 { animation-duration: 1750ms; transition-duration: 1750ms; }
+.dur-1800 { animation-duration: 1800ms; transition-duration: 1800ms; }
+.dur-1850 { animation-duration: 1850ms; transition-duration: 1850ms; }
+.dur-1900 { animation-duration: 1900ms; transition-duration: 1900ms; }
+.dur-1950 { animation-duration: 1950ms; transition-duration: 1950ms; }
+.dur-2000 { animation-duration: 2000ms; transition-duration: 2000ms; }
+.dur-2050 { animation-duration: 2050ms; transition-duration: 2050ms; }
+.dur-2100 { animation-duration: 2100ms; transition-duration: 2100ms; }
+.dur-2150 { animation-duration: 2150ms; transition-duration: 2150ms; }
+.dur-2200 { animation-duration: 2200ms; transition-duration: 2200ms; }
+.dur-2250 { animation-duration: 2250ms; transition-duration: 2250ms; }
+.dur-2300 { animation-duration: 2300ms; transition-duration: 2300ms; }
+.dur-2350 { animation-duration: 2350ms; transition-duration: 2350ms; }
+.dur-2400 { animation-duration: 2400ms; transition-duration: 2400ms; }
+.dur-2450 { animation-duration: 2450ms; transition-duration: 2450ms; }
+.dur-2500 { animation-duration: 2500ms; transition-duration: 2500ms; }
+.dur-2550 { animation-duration: 2550ms; transition-duration: 2550ms; }
+.dur-2600 { animation-duration: 2600ms; transition-duration: 2600ms; }
+.dur-2650 { animation-duration: 2650ms; transition-duration: 2650ms; }
+.dur-2700 { animation-duration: 2700ms; transition-duration: 2700ms; }
+.dur-2750 { animation-duration: 2750ms; transition-duration: 2750ms; }
+.dur-2800 { animation-duration: 2800ms; transition-duration: 2800ms; }
+.dur-2850 { animation-duration: 2850ms; transition-duration: 2850ms; }
+.dur-2900 { animation-duration: 2900ms; transition-duration: 2900ms; }
+.dur-2950 { animation-duration: 2950ms; transition-duration: 2950ms; }
+.dur-3000 { animation-duration: 3000ms; transition-duration: 3000ms; }
+
+/* ---- Delay ---- */
+.delay-0 { animation-delay: 0ms; transition-delay: 0ms; }
+.delay-50 { animation-delay: 50ms; transition-delay: 50ms; }
+.delay-100 { animation-delay: 100ms; transition-delay: 100ms; }
+.delay-150 { animation-delay: 150ms; transition-delay: 150ms; }
+.delay-200 { animation-delay: 200ms; transition-delay: 200ms; }
+.delay-250 { animation-delay: 250ms; transition-delay: 250ms; }
+.delay-300 { animation-delay: 300ms; transition-delay: 300ms; }
+.delay-350 { animation-delay: 350ms; transition-delay: 350ms; }
+.delay-400 { animation-delay: 400ms; transition-delay: 400ms; }
+.delay-450 { animation-delay: 450ms; transition-delay: 450ms; }
+.delay-500 { animation-delay: 500ms; transition-delay: 500ms; }
+.delay-550 { animation-delay: 550ms; transition-delay: 550ms; }
+.delay-600 { animation-delay: 600ms; transition-delay: 600ms; }
+.delay-650 { animation-delay: 650ms; transition-delay: 650ms; }
+.delay-700 { animation-delay: 700ms; transition-delay: 700ms; }
+.delay-750 { animation-delay: 750ms; transition-delay: 750ms; }
+.delay-800 { animation-delay: 800ms; transition-delay: 800ms; }
+.delay-850 { animation-delay: 850ms; transition-delay: 850ms; }
+.delay-900 { animation-delay: 900ms; transition-delay: 900ms; }
+.delay-950 { animation-delay: 950ms; transition-delay: 950ms; }
+.delay-1000 { animation-delay: 1000ms; transition-delay: 1000ms; }
+.delay-1050 { animation-delay: 1050ms; transition-delay: 1050ms; }
+.delay-1100 { animation-delay: 1100ms; transition-delay: 1100ms; }
+.delay-1150 { animation-delay: 1150ms; transition-delay: 1150ms; }
+.delay-1200 { animation-delay: 1200ms; transition-delay: 1200ms; }
+.delay-1250 { animation-delay: 1250ms; transition-delay: 1250ms; }
+.delay-1300 { animation-delay: 1300ms; transition-delay: 1300ms; }
+.delay-1350 { animation-delay: 1350ms; transition-delay: 1350ms; }
+.delay-1400 { animation-delay: 1400ms; transition-delay: 1400ms; }
+.delay-1450 { animation-delay: 1450ms; transition-delay: 1450ms; }
+.delay-1500 { animation-delay: 1500ms; transition-delay: 1500ms; }
+.delay-1550 { animation-delay: 1550ms; transition-delay: 1550ms; }
+.delay-1600 { animation-delay: 1600ms; transition-delay: 1600ms; }
+.delay-1650 { animation-delay: 1650ms; transition-delay: 1650ms; }
+.delay-1700 { animation-delay: 1700ms; transition-delay: 1700ms; }
+.delay-1750 { animation-delay: 1750ms; transition-delay: 1750ms; }
+.delay-1800 { animation-delay: 1800ms; transition-delay: 1800ms; }
+.delay-1850 { animation-delay: 1850ms; transition-delay: 1850ms; }
+.delay-1900 { animation-delay: 1900ms; transition-delay: 1900ms; }
+.delay-1950 { animation-delay: 1950ms; transition-delay: 1950ms; }
+.delay-2000 { animation-delay: 2000ms; transition-delay: 2000ms; }
+.delay-2050 { animation-delay: 2050ms; transition-delay: 2050ms; }
+.delay-2100 { animation-delay: 2100ms; transition-delay: 2100ms; }
+.delay-2150 { animation-delay: 2150ms; transition-delay: 2150ms; }
+.delay-2200 { animation-delay: 2200ms; transition-delay: 2200ms; }
+.delay-2250 { animation-delay: 2250ms; transition-delay: 2250ms; }
+.delay-2300 { animation-delay: 2300ms; transition-delay: 2300ms; }
+.delay-2350 { animation-delay: 2350ms; transition-delay: 2350ms; }
+.delay-2400 { animation-delay: 2400ms; transition-delay: 2400ms; }
+.delay-2450 { animation-delay: 2450ms; transition-delay: 2450ms; }
+.delay-2500 { animation-delay: 2500ms; transition-delay: 2500ms; }
+.delay-2550 { animation-delay: 2550ms; transition-delay: 2550ms; }
+.delay-2600 { animation-delay: 2600ms; transition-delay: 2600ms; }
+.delay-2650 { animation-delay: 2650ms; transition-delay: 2650ms; }
+.delay-2700 { animation-delay: 2700ms; transition-delay: 2700ms; }
+.delay-2750 { animation-delay: 2750ms; transition-delay: 2750ms; }
+.delay-2800 { animation-delay: 2800ms; transition-delay: 2800ms; }
+.delay-2850 { animation-delay: 2850ms; transition-delay: 2850ms; }
+.delay-2900 { animation-delay: 2900ms; transition-delay: 2900ms; }
+.delay-2950 { animation-delay: 2950ms; transition-delay: 2950ms; }
+.delay-3000 { animation-delay: 3000ms; transition-delay: 3000ms; }
+
+/* ---- Negative delay ---- */
+.delay-n50 { animation-delay: -50ms; }
+.delay-n100 { animation-delay: -100ms; }
+.delay-n150 { animation-delay: -150ms; }
+.delay-n200 { animation-delay: -200ms; }
+.delay-n250 { animation-delay: -250ms; }
+.delay-n300 { animation-delay: -300ms; }
+.delay-n350 { animation-delay: -350ms; }
+.delay-n400 { animation-delay: -400ms; }
+.delay-n450 { animation-delay: -450ms; }
+.delay-n500 { animation-delay: -500ms; }
+.delay-n550 { animation-delay: -550ms; }
+.delay-n600 { animation-delay: -600ms; }
+.delay-n650 { animation-delay: -650ms; }
+.delay-n700 { animation-delay: -700ms; }
+.delay-n750 { animation-delay: -750ms; }
+.delay-n800 { animation-delay: -800ms; }
+.delay-n850 { animation-delay: -850ms; }
+.delay-n900 { animation-delay: -900ms; }
+.delay-n950 { animation-delay: -950ms; }
+.delay-n1000 { animation-delay: -1000ms; }
+
+/* ---- Easing ---- */
+.ease-linear { animation-timing-function: linear; transition-timing-function: linear; }
+.ease-ease { animation-timing-function: ease; transition-timing-function: ease; }
+.ease-ease-in { animation-timing-function: ease-in; transition-timing-function: ease-in; }
+.ease-ease-out { animation-timing-function: ease-out; transition-timing-function: ease-out; }
+.ease-ease-in-out { animation-timing-function: ease-in-out; transition-timing-function: ease-in-out; }
+.ease-expo-out { animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1); transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1); }
+.ease-spring { animation-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1); transition-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1); }
+.ease-smooth { animation-timing-function: cubic-bezier(0.45, 0, 0.15, 1); transition-timing-function: cubic-bezier(0.45, 0, 0.15, 1); }
+.ease-back-in { animation-timing-function: cubic-bezier(0.36, 0, 0.66, -0.56); transition-timing-function: cubic-bezier(0.36, 0, 0.66, -0.56); }
+.ease-back-out { animation-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1); transition-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1); }
+
+/* ---- Fill mode ---- */
+.fill-none { animation-fill-mode: none; }
+.fill-forwards { animation-fill-mode: forwards; }
+.fill-backwards { animation-fill-mode: backwards; }
+.fill-both { animation-fill-mode: both; }
+
+/* ---- Iteration ---- */
+.iter-1 { animation-iteration-count: 1; }
+.iter-2 { animation-iteration-count: 2; }
+.iter-3 { animation-iteration-count: 3; }
+.iter-4 { animation-iteration-count: 4; }
+.iter-5 { animation-iteration-count: 5; }
+.iter-6 { animation-iteration-count: 6; }
+.iter-7 { animation-iteration-count: 7; }
+.iter-8 { animation-iteration-count: 8; }
+.iter-9 { animation-iteration-count: 9; }
+.iter-10 { animation-iteration-count: 10; }
+.iter-infinite { animation-iteration-count: infinite; }
+
+/* ---- Direction ---- */
+.dir-normal { animation-direction: normal; }
+.dir-reverse { animation-direction: reverse; }
+.dir-alternate { animation-direction: alternate; }
+.dir-alternate-reverse { animation-direction: alternate-reverse; }
+.anim-paused { animation-play-state: paused; }
+.anim-running { animation-play-state: running; }
+
+/* ---- Animation presets ---- */
+.anim-preset-1 { animation: pulse-6 537ms var(--ease-spring) both 61ms; }
+.anim-preset-2 { animation: shake-4 674ms var(--ease-spring) both 122ms; }
+.anim-preset-3 { animation: bounce-6 811ms var(--ease-spring) both 183ms; }
+.anim-preset-4 { animation: fade-up-5 948ms var(--ease-spring) both 244ms; }
+.anim-preset-5 { animation: fade-down-5 1085ms var(--ease-spring) both 305ms; }
+.anim-preset-6 { animation: zoom-in-4 1222ms var(--ease-spring) both 366ms; }
+.anim-preset-7 { animation: slide-left-4 1359ms var(--ease-spring) both 427ms; }
+.anim-preset-8 { animation: float-8 1496ms var(--ease-spring) both 488ms; }
+.anim-preset-9 { animation: pulse-6 1633ms var(--ease-spring) both 549ms; }
+.anim-preset-10 { animation: shake-4 1770ms var(--ease-spring) both 610ms; }
+.anim-preset-11 { animation: bounce-6 1907ms var(--ease-spring) both 671ms; }
+.anim-preset-12 { animation: fade-up-5 2044ms var(--ease-spring) both 732ms; }
+.anim-preset-13 { animation: fade-down-5 2181ms var(--ease-spring) both 793ms; }
+.anim-preset-14 { animation: zoom-in-4 2318ms var(--ease-spring) both 54ms; }
+.anim-preset-15 { animation: slide-left-4 2455ms var(--ease-spring) both 115ms; }
+.anim-preset-16 { animation: float-8 2592ms var(--ease-spring) both 176ms; }
+.anim-preset-17 { animation: pulse-6 529ms var(--ease-spring) both 237ms; }
+.anim-preset-18 { animation: shake-4 666ms var(--ease-spring) both 298ms; }
+.anim-preset-19 { animation: bounce-6 803ms var(--ease-spring) both 359ms; }
+.anim-preset-20 { animation: fade-up-5 940ms var(--ease-spring) both 420ms; }
+.anim-preset-21 { animation: fade-down-5 1077ms var(--ease-spring) both 481ms; }
+.anim-preset-22 { animation: zoom-in-4 1214ms var(--ease-spring) both 542ms; }
+.anim-preset-23 { animation: slide-left-4 1351ms var(--ease-spring) both 603ms; }
+.anim-preset-24 { animation: float-8 1488ms var(--ease-spring) both 664ms; }
+.anim-preset-25 { animation: pulse-6 1625ms var(--ease-spring) both 725ms; }
+.anim-preset-26 { animation: shake-4 1762ms var(--ease-spring) both 786ms; }
+.anim-preset-27 { animation: bounce-6 1899ms var(--ease-spring) both 47ms; }
+.anim-preset-28 { animation: fade-up-5 2036ms var(--ease-spring) both 108ms; }
+.anim-preset-29 { animation: fade-down-5 2173ms var(--ease-spring) both 169ms; }
+.anim-preset-30 { animation: zoom-in-4 2310ms var(--ease-spring) both 230ms; }
+.anim-preset-31 { animation: slide-left-4 2447ms var(--ease-spring) both 291ms; }
+.anim-preset-32 { animation: float-8 2584ms var(--ease-spring) both 352ms; }
+.anim-preset-33 { animation: pulse-6 521ms var(--ease-spring) both 413ms; }
+.anim-preset-34 { animation: shake-4 658ms var(--ease-spring) both 474ms; }
+.anim-preset-35 { animation: bounce-6 795ms var(--ease-spring) both 535ms; }
+.anim-preset-36 { animation: fade-up-5 932ms var(--ease-spring) both 596ms; }
+.anim-preset-37 { animation: fade-down-5 1069ms var(--ease-spring) both 657ms; }
+.anim-preset-38 { animation: zoom-in-4 1206ms var(--ease-spring) both 718ms; }
+.anim-preset-39 { animation: slide-left-4 1343ms var(--ease-spring) both 779ms; }
+.anim-preset-40 { animation: float-8 1480ms var(--ease-spring) both 40ms; }
+.anim-preset-41 { animation: pulse-6 1617ms var(--ease-spring) both 101ms; }
+.anim-preset-42 { animation: shake-4 1754ms var(--ease-spring) both 162ms; }
+.anim-preset-43 { animation: bounce-6 1891ms var(--ease-spring) both 223ms; }
+.anim-preset-44 { animation: fade-up-5 2028ms var(--ease-spring) both 284ms; }
+.anim-preset-45 { animation: fade-down-5 2165ms var(--ease-spring) both 345ms; }
+.anim-preset-46 { animation: zoom-in-4 2302ms var(--ease-spring) both 406ms; }
+.anim-preset-47 { animation: slide-left-4 2439ms var(--ease-spring) both 467ms; }
+.anim-preset-48 { animation: float-8 2576ms var(--ease-spring) both 528ms; }
+.anim-preset-49 { animation: pulse-6 513ms var(--ease-spring) both 589ms; }
+.anim-preset-50 { animation: shake-4 650ms var(--ease-spring) both 650ms; }
+.anim-preset-51 { animation: bounce-6 787ms var(--ease-spring) both 711ms; }
+.anim-preset-52 { animation: fade-up-5 924ms var(--ease-spring) both 772ms; }
+.anim-preset-53 { animation: fade-down-5 1061ms var(--ease-spring) both 33ms; }
+.anim-preset-54 { animation: zoom-in-4 1198ms var(--ease-spring) both 94ms; }
+.anim-preset-55 { animation: slide-left-4 1335ms var(--ease-spring) both 155ms; }
+.anim-preset-56 { animation: float-8 1472ms var(--ease-spring) both 216ms; }
+.anim-preset-57 { animation: pulse-6 1609ms var(--ease-spring) both 277ms; }
+.anim-preset-58 { animation: shake-4 1746ms var(--ease-spring) both 338ms; }
+.anim-preset-59 { animation: bounce-6 1883ms var(--ease-spring) both 399ms; }
+.anim-preset-60 { animation: fade-up-5 2020ms var(--ease-spring) both 460ms; }
+.anim-preset-61 { animation: fade-down-5 2157ms var(--ease-spring) both 521ms; }
+.anim-preset-62 { animation: zoom-in-4 2294ms var(--ease-spring) both 582ms; }
+.anim-preset-63 { animation: slide-left-4 2431ms var(--ease-spring) both 643ms; }
+.anim-preset-64 { animation: float-8 2568ms var(--ease-spring) both 704ms; }
+.anim-preset-65 { animation: pulse-6 505ms var(--ease-spring) both 765ms; }
+.anim-preset-66 { animation: shake-4 642ms var(--ease-spring) both 26ms; }
+.anim-preset-67 { animation: bounce-6 779ms var(--ease-spring) both 87ms; }
+.anim-preset-68 { animation: fade-up-5 916ms var(--ease-spring) both 148ms; }
+.anim-preset-69 { animation: fade-down-5 1053ms var(--ease-spring) both 209ms; }
+.anim-preset-70 { animation: zoom-in-4 1190ms var(--ease-spring) both 270ms; }
+.anim-preset-71 { animation: slide-left-4 1327ms var(--ease-spring) both 331ms; }
+.anim-preset-72 { animation: float-8 1464ms var(--ease-spring) both 392ms; }
+.anim-preset-73 { animation: pulse-6 1601ms var(--ease-spring) both 453ms; }
+.anim-preset-74 { animation: shake-4 1738ms var(--ease-spring) both 514ms; }
+.anim-preset-75 { animation: bounce-6 1875ms var(--ease-spring) both 575ms; }
+.anim-preset-76 { animation: fade-up-5 2012ms var(--ease-spring) both 636ms; }
+.anim-preset-77 { animation: fade-down-5 2149ms var(--ease-spring) both 697ms; }
+.anim-preset-78 { animation: zoom-in-4 2286ms var(--ease-spring) both 758ms; }
+.anim-preset-79 { animation: slide-left-4 2423ms var(--ease-spring) both 19ms; }
+.anim-preset-80 { animation: float-8 2560ms var(--ease-spring) both 80ms; }
+
+/* ---- Keyframes: float ---- */
+@keyframes float-1 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-2px) rotate(-2deg); }
+}
+@keyframes float-2 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-4px) rotate(0deg); }
+}
+@keyframes float-3 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-6px) rotate(2deg); }
+}
+@keyframes float-4 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(4deg); }
+}
+@keyframes float-5 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(-4deg); }
+}
+@keyframes float-6 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(-2deg); }
+}
+@keyframes float-7 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-14px) rotate(0deg); }
+}
+@keyframes float-8 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-16px) rotate(2deg); }
+}
+@keyframes float-9 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-18px) rotate(4deg); }
+}
+@keyframes float-10 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(-4deg); }
+}
+@keyframes float-11 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-22px) rotate(-2deg); }
+}
+@keyframes float-12 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-24px) rotate(0deg); }
+}
+@keyframes float-13 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-26px) rotate(2deg); }
+}
+@keyframes float-14 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-28px) rotate(4deg); }
+}
+@keyframes float-15 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-30px) rotate(-4deg); }
+}
+@keyframes float-16 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-32px) rotate(-2deg); }
+}
+@keyframes float-17 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-34px) rotate(0deg); }
+}
+@keyframes float-18 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-36px) rotate(2deg); }
+}
+@keyframes float-19 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-38px) rotate(4deg); }
+}
+@keyframes float-20 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-40px) rotate(-4deg); }
+}
+@keyframes float-21 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-42px) rotate(-2deg); }
+}
+@keyframes float-22 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-44px) rotate(0deg); }
+}
+@keyframes float-23 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-46px) rotate(2deg); }
+}
+@keyframes float-24 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-48px) rotate(4deg); }
+}
+@keyframes float-25 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-50px) rotate(-4deg); }
+}
+@keyframes float-26 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-52px) rotate(-2deg); }
+}
+@keyframes float-27 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-54px) rotate(0deg); }
+}
+@keyframes float-28 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-56px) rotate(2deg); }
+}
+@keyframes float-29 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-58px) rotate(4deg); }
+}
+@keyframes float-30 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-60px) rotate(-4deg); }
+}
+@keyframes float-31 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-62px) rotate(-2deg); }
+}
+@keyframes float-32 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-64px) rotate(0deg); }
+}
+@keyframes float-33 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-66px) rotate(2deg); }
+}
+@keyframes float-34 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-68px) rotate(4deg); }
+}
+@keyframes float-35 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-70px) rotate(-4deg); }
+}
+@keyframes float-36 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-72px) rotate(-2deg); }
+}
+@keyframes float-37 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-74px) rotate(0deg); }
+}
+@keyframes float-38 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-76px) rotate(2deg); }
+}
+@keyframes float-39 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-78px) rotate(4deg); }
+}
+@keyframes float-40 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-80px) rotate(-4deg); }
+}
+
+/* ---- Keyframes: pulse ---- */
+@keyframes pulse-1 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.015); opacity: 0.84; }
+}
+@keyframes pulse-2 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.030); opacity: 0.83; }
+}
+@keyframes pulse-3 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.045); opacity: 0.81; }
+}
+@keyframes pulse-4 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.060); opacity: 0.80; }
+}
+@keyframes pulse-5 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.075); opacity: 0.79; }
+}
+@keyframes pulse-6 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.090); opacity: 0.78; }
+}
+@keyframes pulse-7 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.105); opacity: 0.77; }
+}
+@keyframes pulse-8 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.120); opacity: 0.75; }
+}
+@keyframes pulse-9 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.135); opacity: 0.74; }
+}
+@keyframes pulse-10 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.150); opacity: 0.73; }
+}
+@keyframes pulse-11 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.165); opacity: 0.72; }
+}
+@keyframes pulse-12 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.180); opacity: 0.71; }
+}
+@keyframes pulse-13 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.195); opacity: 0.69; }
+}
+@keyframes pulse-14 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.210); opacity: 0.68; }
+}
+@keyframes pulse-15 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.225); opacity: 0.67; }
+}
+@keyframes pulse-16 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.240); opacity: 0.66; }
+}
+@keyframes pulse-17 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.255); opacity: 0.65; }
+}
+@keyframes pulse-18 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.270); opacity: 0.63; }
+}
+@keyframes pulse-19 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.285); opacity: 0.62; }
+}
+@keyframes pulse-20 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.300); opacity: 0.61; }
+}
+@keyframes pulse-21 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.315); opacity: 0.60; }
+}
+@keyframes pulse-22 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.330); opacity: 0.59; }
+}
+@keyframes pulse-23 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.345); opacity: 0.57; }
+}
+@keyframes pulse-24 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.360); opacity: 0.56; }
+}
+@keyframes pulse-25 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.375); opacity: 0.55; }
+}
+@keyframes pulse-26 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.390); opacity: 0.54; }
+}
+@keyframes pulse-27 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.405); opacity: 0.53; }
+}
+@keyframes pulse-28 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.420); opacity: 0.51; }
+}
+@keyframes pulse-29 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.435); opacity: 0.50; }
+}
+@keyframes pulse-30 {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.450); opacity: 0.49; }
+}
+
+/* ---- Keyframes: shake ---- */
+@keyframes shake-1 {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-2px); }
+  40% { transform: translateX(2px); }
+  60% { transform: translateX(-1px); }
+  80% { transform: translateX(1px); }
+}
+@keyframes shake-2 {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-4px); }
+  40% { transform: translateX(4px); }
+  60% { transform: translateX(-2px); }
+  80% { transform: translateX(2px); }
+}
+@keyframes shake-3 {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+@keyframes shake-4 {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+}
+@keyframes shake-5 {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-10px); }
+  40% { transform: translateX(10px); }
+  60% { transform: translateX(-6px); }
+  80% { transform: translateX(6px); }
+}
+@keyframes shake-6 {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-12px); }
+  40% { transform: translateX(12px); }
+  60% { transform: translateX(-7px); }
+  80% { transform: translateX(7px); }
+}
+@keyframes shake-7 {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-14px); }
+  40% { transform: translateX(14px); }
+  60% { transform: translateX(-8px); }
+  80% { transform: translateX(8px); }
+}
+@keyframes shake-8 {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-16px); }
+  40% { transform: translateX(16px); }
+  60% { transform: translateX(-10px); }
+  80% { transform: translateX(10px); }
+}
+@keyframes shake-9 {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-18px); }
+  40% { transform: translateX(18px); }
+  60% { transform: translateX(-11px); }
+  80% { transform: translateX(11px); }
+}
+@keyframes shake-10 {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-20px); }
+  40% { transform: translateX(20px); }
+  60% { transform: translateX(-12px); }
+  80% { transform: translateX(12px); }
+}
+@keyframes shake-11 {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-22px); }
+  40% { transform: translateX(22px); }
+  60% { transform: translateX(-13px); }
+  80% { transform: translateX(13px); }
+}
+@keyframes shake-12 {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-24px); }
+  40% { transform: translateX(24px); }
+  60% { transform: translateX(-14px); }
+  80% { transform: translateX(14px); }
+}
+@keyframes shake-13 {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-26px); }
+  40% { transform: translateX(26px); }
+  60% { transform: translateX(-16px); }
+  80% { transform: translateX(16px); }
+}
+@keyframes shake-14 {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-28px); }
+  40% { transform: translateX(28px); }
+  60% { transform: translateX(-17px); }
+  80% { transform: translateX(17px); }
+}
+@keyframes shake-15 {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-30px); }
+  40% { transform: translateX(30px); }
+  60% { transform: translateX(-18px); }
+  80% { transform: translateX(18px); }
+}
+@keyframes shake-16 {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-32px); }
+  40% { transform: translateX(32px); }
+  60% { transform: translateX(-19px); }
+  80% { transform: translateX(19px); }
+}
+
+/* ---- Keyframes: bounce ---- */
+@keyframes bounce-1 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-3px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-2 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-6px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-3 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-9px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-4 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-12px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-5 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-15px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-6 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-18px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-7 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-21px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-8 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-24px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-9 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-27px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-10 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-30px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-11 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-33px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-12 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-36px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-13 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-39px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-14 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-42px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-15 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-45px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-16 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-48px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-17 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-51px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-18 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-54px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-19 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-57px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+@keyframes bounce-20 {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+  50% { transform: translateY(-60px); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+
+/* ---- Keyframes: fade ---- */
+@keyframes fade-1 {
+  from { opacity: 0.05; }
+  to { opacity: 1; }
+}
+@keyframes fade-2 {
+  from { opacity: 0.10; }
+  to { opacity: 1; }
+}
+@keyframes fade-3 {
+  from { opacity: 0.15; }
+  to { opacity: 1; }
+}
+@keyframes fade-4 {
+  from { opacity: 0.20; }
+  to { opacity: 1; }
+}
+@keyframes fade-5 {
+  from { opacity: 0.25; }
+  to { opacity: 1; }
+}
+@keyframes fade-6 {
+  from { opacity: 0.30; }
+  to { opacity: 1; }
+}
+@keyframes fade-7 {
+  from { opacity: 0.35; }
+  to { opacity: 1; }
+}
+@keyframes fade-8 {
+  from { opacity: 0.40; }
+  to { opacity: 1; }
+}
+@keyframes fade-9 {
+  from { opacity: 0.45; }
+  to { opacity: 1; }
+}
+@keyframes fade-10 {
+  from { opacity: 0.50; }
+  to { opacity: 1; }
+}
+@keyframes fade-11 {
+  from { opacity: 0.55; }
+  to { opacity: 1; }
+}
+@keyframes fade-12 {
+  from { opacity: 0.60; }
+  to { opacity: 1; }
+}
+@keyframes fade-13 {
+  from { opacity: 0.65; }
+  to { opacity: 1; }
+}
+@keyframes fade-14 {
+  from { opacity: 0.70; }
+  to { opacity: 1; }
+}
+@keyframes fade-15 {
+  from { opacity: 0.75; }
+  to { opacity: 1; }
+}
+@keyframes fade-16 {
+  from { opacity: 0.80; }
+  to { opacity: 1; }
+}
+@keyframes fade-17 {
+  from { opacity: 0.85; }
+  to { opacity: 1; }
+}
+@keyframes fade-18 {
+  from { opacity: 0.90; }
+  to { opacity: 1; }
+}
+@keyframes fade-19 {
+  from { opacity: 0.95; }
+  to { opacity: 1; }
+}
+@keyframes fade-20 {
+  from { opacity: 1.00; }
+  to { opacity: 1; }
+}
+@keyframes fade-in-5 { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fade-out-5 { from { opacity: 1; } to { opacity: 0; } }
+
+/* ---- Keyframes: directional fades ---- */
+@keyframes fade-up-1 { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-down-1 { from { opacity: 0; transform: translateY(-14px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-left-1 { from { opacity: 0; transform: translateX(14px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-right-1 { from { opacity: 0; transform: translateX(-14px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-up-2 { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-down-2 { from { opacity: 0; transform: translateY(-28px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-left-2 { from { opacity: 0; transform: translateX(28px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-right-2 { from { opacity: 0; transform: translateX(-28px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-up-3 { from { opacity: 0; transform: translateY(42px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-down-3 { from { opacity: 0; transform: translateY(-42px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-left-3 { from { opacity: 0; transform: translateX(42px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-right-3 { from { opacity: 0; transform: translateX(-42px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-up-4 { from { opacity: 0; transform: translateY(56px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-down-4 { from { opacity: 0; transform: translateY(-56px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-left-4 { from { opacity: 0; transform: translateX(56px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-right-4 { from { opacity: 0; transform: translateX(-56px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-up-5 { from { opacity: 0; transform: translateY(70px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-down-5 { from { opacity: 0; transform: translateY(-70px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-left-5 { from { opacity: 0; transform: translateX(70px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-right-5 { from { opacity: 0; transform: translateX(-70px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-up-6 { from { opacity: 0; transform: translateY(84px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-down-6 { from { opacity: 0; transform: translateY(-84px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-left-6 { from { opacity: 0; transform: translateX(84px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-right-6 { from { opacity: 0; transform: translateX(-84px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-up-7 { from { opacity: 0; transform: translateY(98px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-down-7 { from { opacity: 0; transform: translateY(-98px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-left-7 { from { opacity: 0; transform: translateX(98px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-right-7 { from { opacity: 0; transform: translateX(-98px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-up-8 { from { opacity: 0; transform: translateY(112px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-down-8 { from { opacity: 0; transform: translateY(-112px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-left-8 { from { opacity: 0; transform: translateX(112px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-right-8 { from { opacity: 0; transform: translateX(-112px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-up-9 { from { opacity: 0; transform: translateY(126px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-down-9 { from { opacity: 0; transform: translateY(-126px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-left-9 { from { opacity: 0; transform: translateX(126px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-right-9 { from { opacity: 0; transform: translateX(-126px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-up-10 { from { opacity: 0; transform: translateY(140px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-down-10 { from { opacity: 0; transform: translateY(-140px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-left-10 { from { opacity: 0; transform: translateX(140px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-right-10 { from { opacity: 0; transform: translateX(-140px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-up-11 { from { opacity: 0; transform: translateY(154px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-down-11 { from { opacity: 0; transform: translateY(-154px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-left-11 { from { opacity: 0; transform: translateX(154px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-right-11 { from { opacity: 0; transform: translateX(-154px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-up-12 { from { opacity: 0; transform: translateY(168px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-down-12 { from { opacity: 0; transform: translateY(-168px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-left-12 { from { opacity: 0; transform: translateX(168px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-right-12 { from { opacity: 0; transform: translateX(-168px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-up-13 { from { opacity: 0; transform: translateY(182px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-down-13 { from { opacity: 0; transform: translateY(-182px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-left-13 { from { opacity: 0; transform: translateX(182px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-right-13 { from { opacity: 0; transform: translateX(-182px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-up-14 { from { opacity: 0; transform: translateY(196px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-down-14 { from { opacity: 0; transform: translateY(-196px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-left-14 { from { opacity: 0; transform: translateX(196px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-right-14 { from { opacity: 0; transform: translateX(-196px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-up-15 { from { opacity: 0; transform: translateY(210px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-down-15 { from { opacity: 0; transform: translateY(-210px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-left-15 { from { opacity: 0; transform: translateX(210px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-right-15 { from { opacity: 0; transform: translateX(-210px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-up-16 { from { opacity: 0; transform: translateY(224px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-down-16 { from { opacity: 0; transform: translateY(-224px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-left-16 { from { opacity: 0; transform: translateX(224px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fade-right-16 { from { opacity: 0; transform: translateX(-224px); } to { opacity: 1; transform: translateX(0); } }
+
+/* ---- Keyframes: slide ---- */
+@keyframes slide-up-1 { from { transform: translateY(20%); } to { transform: translateY(0); } }
+@keyframes slide-down-1 { from { transform: translateY(-20%); } to { transform: translateY(0); } }
+@keyframes slide-left-1 { from { transform: translateX(20%); } to { transform: translateX(0); } }
+@keyframes slide-right-1 { from { transform: translateX(-20%); } to { transform: translateX(0); } }
+@keyframes slide-up-2 { from { transform: translateY(40%); } to { transform: translateY(0); } }
+@keyframes slide-down-2 { from { transform: translateY(-40%); } to { transform: translateY(0); } }
+@keyframes slide-left-2 { from { transform: translateX(40%); } to { transform: translateX(0); } }
+@keyframes slide-right-2 { from { transform: translateX(-40%); } to { transform: translateX(0); } }
+@keyframes slide-up-3 { from { transform: translateY(60%); } to { transform: translateY(0); } }
+@keyframes slide-down-3 { from { transform: translateY(-60%); } to { transform: translateY(0); } }
+@keyframes slide-left-3 { from { transform: translateX(60%); } to { transform: translateX(0); } }
+@keyframes slide-right-3 { from { transform: translateX(-60%); } to { transform: translateX(0); } }
+@keyframes slide-up-4 { from { transform: translateY(80%); } to { transform: translateY(0); } }
+@keyframes slide-down-4 { from { transform: translateY(-80%); } to { transform: translateY(0); } }
+@keyframes slide-left-4 { from { transform: translateX(80%); } to { transform: translateX(0); } }
+@keyframes slide-right-4 { from { transform: translateX(-80%); } to { transform: translateX(0); } }
+@keyframes slide-up-5 { from { transform: translateY(100%); } to { transform: translateY(0); } }
+@keyframes slide-down-5 { from { transform: translateY(-100%); } to { transform: translateY(0); } }
+@keyframes slide-left-5 { from { transform: translateX(100%); } to { transform: translateX(0); } }
+@keyframes slide-right-5 { from { transform: translateX(-100%); } to { transform: translateX(0); } }
+@keyframes slide-up-6 { from { transform: translateY(120%); } to { transform: translateY(0); } }
+@keyframes slide-down-6 { from { transform: translateY(-120%); } to { transform: translateY(0); } }
+@keyframes slide-left-6 { from { transform: translateX(120%); } to { transform: translateX(0); } }
+@keyframes slide-right-6 { from { transform: translateX(-120%); } to { transform: translateX(0); } }
+@keyframes slide-up-7 { from { transform: translateY(140%); } to { transform: translateY(0); } }
+@keyframes slide-down-7 { from { transform: translateY(-140%); } to { transform: translateY(0); } }
+@keyframes slide-left-7 { from { transform: translateX(140%); } to { transform: translateX(0); } }
+@keyframes slide-right-7 { from { transform: translateX(-140%); } to { transform: translateX(0); } }
+@keyframes slide-up-8 { from { transform: translateY(160%); } to { transform: translateY(0); } }
+@keyframes slide-down-8 { from { transform: translateY(-160%); } to { transform: translateY(0); } }
+@keyframes slide-left-8 { from { transform: translateX(160%); } to { transform: translateX(0); } }
+@keyframes slide-right-8 { from { transform: translateX(-160%); } to { transform: translateX(0); } }
+@keyframes slide-up-9 { from { transform: translateY(180%); } to { transform: translateY(0); } }
+@keyframes slide-down-9 { from { transform: translateY(-180%); } to { transform: translateY(0); } }
+@keyframes slide-left-9 { from { transform: translateX(180%); } to { transform: translateX(0); } }
+@keyframes slide-right-9 { from { transform: translateX(-180%); } to { transform: translateX(0); } }
+@keyframes slide-up-10 { from { transform: translateY(200%); } to { transform: translateY(0); } }
+@keyframes slide-down-10 { from { transform: translateY(-200%); } to { transform: translateY(0); } }
+@keyframes slide-left-10 { from { transform: translateX(200%); } to { transform: translateX(0); } }
+@keyframes slide-right-10 { from { transform: translateX(-200%); } to { transform: translateX(0); } }
+@keyframes slide-up-11 { from { transform: translateY(220%); } to { transform: translateY(0); } }
+@keyframes slide-down-11 { from { transform: translateY(-220%); } to { transform: translateY(0); } }
+@keyframes slide-left-11 { from { transform: translateX(220%); } to { transform: translateX(0); } }
+@keyframes slide-right-11 { from { transform: translateX(-220%); } to { transform: translateX(0); } }
+@keyframes slide-up-12 { from { transform: translateY(240%); } to { transform: translateY(0); } }
+@keyframes slide-down-12 { from { transform: translateY(-240%); } to { transform: translateY(0); } }
+@keyframes slide-left-12 { from { transform: translateX(240%); } to { transform: translateX(0); } }
+@keyframes slide-right-12 { from { transform: translateX(-240%); } to { transform: translateX(0); } }
+@keyframes slide-up-13 { from { transform: translateY(260%); } to { transform: translateY(0); } }
+@keyframes slide-down-13 { from { transform: translateY(-260%); } to { transform: translateY(0); } }
+@keyframes slide-left-13 { from { transform: translateX(260%); } to { transform: translateX(0); } }
+@keyframes slide-right-13 { from { transform: translateX(-260%); } to { transform: translateX(0); } }
+@keyframes slide-up-14 { from { transform: translateY(280%); } to { transform: translateY(0); } }
+@keyframes slide-down-14 { from { transform: translateY(-280%); } to { transform: translateY(0); } }
+@keyframes slide-left-14 { from { transform: translateX(280%); } to { transform: translateX(0); } }
+@keyframes slide-right-14 { from { transform: translateX(-280%); } to { transform: translateX(0); } }
+@keyframes slide-up-15 { from { transform: translateY(300%); } to { transform: translateY(0); } }
+@keyframes slide-down-15 { from { transform: translateY(-300%); } to { transform: translateY(0); } }
+@keyframes slide-left-15 { from { transform: translateX(300%); } to { transform: translateX(0); } }
+@keyframes slide-right-15 { from { transform: translateX(-300%); } to { transform: translateX(0); } }
+@keyframes slide-up-16 { from { transform: translateY(320%); } to { transform: translateY(0); } }
+@keyframes slide-down-16 { from { transform: translateY(-320%); } to { transform: translateY(0); } }
+@keyframes slide-left-16 { from { transform: translateX(320%); } to { transform: translateX(0); } }
+@keyframes slide-right-16 { from { transform: translateX(-320%); } to { transform: translateX(0); } }
+
+/* ---- Keyframes: zoom / flip ---- */
+@keyframes zoom-in-1 { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+@keyframes zoom-out-1 { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(0.95); } }
+@keyframes zoom-in-2 { from { opacity: 0; transform: scale(0.90); } to { opacity: 1; transform: scale(1); } }
+@keyframes zoom-out-2 { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(0.90); } }
+@keyframes zoom-in-3 { from { opacity: 0; transform: scale(0.85); } to { opacity: 1; transform: scale(1); } }
+@keyframes zoom-out-3 { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(0.85); } }
+@keyframes zoom-in-4 { from { opacity: 0; transform: scale(0.80); } to { opacity: 1; transform: scale(1); } }
+@keyframes zoom-out-4 { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(0.80); } }
+@keyframes zoom-in-5 { from { opacity: 0; transform: scale(0.75); } to { opacity: 1; transform: scale(1); } }
+@keyframes zoom-out-5 { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(0.75); } }
+@keyframes zoom-in-6 { from { opacity: 0; transform: scale(0.70); } to { opacity: 1; transform: scale(1); } }
+@keyframes zoom-out-6 { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(0.70); } }
+@keyframes zoom-in-7 { from { opacity: 0; transform: scale(0.65); } to { opacity: 1; transform: scale(1); } }
+@keyframes zoom-out-7 { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(0.65); } }
+@keyframes zoom-in-8 { from { opacity: 0; transform: scale(0.60); } to { opacity: 1; transform: scale(1); } }
+@keyframes zoom-out-8 { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(0.60); } }
+@keyframes zoom-in-9 { from { opacity: 0; transform: scale(0.55); } to { opacity: 1; transform: scale(1); } }
+@keyframes zoom-out-9 { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(0.55); } }
+@keyframes zoom-in-10 { from { opacity: 0; transform: scale(0.50); } to { opacity: 1; transform: scale(1); } }
+@keyframes zoom-out-10 { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(0.50); } }
+@keyframes zoom-in-11 { from { opacity: 0; transform: scale(0.45); } to { opacity: 1; transform: scale(1); } }
+@keyframes zoom-out-11 { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(0.45); } }
+@keyframes zoom-in-12 { from { opacity: 0; transform: scale(0.40); } to { opacity: 1; transform: scale(1); } }
+@keyframes zoom-out-12 { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(0.40); } }
+@keyframes zoom-in-13 { from { opacity: 0; transform: scale(0.35); } to { opacity: 1; transform: scale(1); } }
+@keyframes zoom-out-13 { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(0.35); } }
+@keyframes zoom-in-14 { from { opacity: 0; transform: scale(0.30); } to { opacity: 1; transform: scale(1); } }
+@keyframes zoom-out-14 { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(0.30); } }
+@keyframes zoom-in-15 { from { opacity: 0; transform: scale(0.25); } to { opacity: 1; transform: scale(1); } }
+@keyframes zoom-out-15 { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(0.25); } }
+@keyframes zoom-in-16 { from { opacity: 0; transform: scale(0.20); } to { opacity: 1; transform: scale(1); } }
+@keyframes zoom-out-16 { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(0.20); } }
+@keyframes flip-1 { from { transform: perspective(800px) rotateY(0); } to { transform: perspective(800px) rotateY(90deg); } }
+@keyframes flip-x-1 { from { transform: perspective(800px) rotateX(0); } to { transform: perspective(800px) rotateX(90deg); } }
+@keyframes flip-2 { from { transform: perspective(800px) rotateY(0); } to { transform: perspective(800px) rotateY(180deg); } }
+@keyframes flip-x-2 { from { transform: perspective(800px) rotateX(0); } to { transform: perspective(800px) rotateX(180deg); } }
+@keyframes flip-3 { from { transform: perspective(800px) rotateY(0); } to { transform: perspective(800px) rotateY(270deg); } }
+@keyframes flip-x-3 { from { transform: perspective(800px) rotateX(0); } to { transform: perspective(800px) rotateX(270deg); } }
+@keyframes flip-4 { from { transform: perspective(800px) rotateY(0); } to { transform: perspective(800px) rotateY(360deg); } }
+@keyframes flip-x-4 { from { transform: perspective(800px) rotateX(0); } to { transform: perspective(800px) rotateX(360deg); } }
+
+/* ---- Keyframes: spin ---- */
+@keyframes spin-1 { to { transform: rotate(360deg); } }
+@keyframes spin-2 { to { transform: rotate(720deg); } }
+@keyframes spin-3 { to { transform: rotate(1080deg); } }
+@keyframes spin-4 { to { transform: rotate(1440deg); } }
+@keyframes spin-5 { to { transform: rotate(1800deg); } }
+@keyframes spin-rev { to { transform: rotate(-360deg); } }
+
+/* ---- Keyframes: wobble / swing / tada / jello / rubber ---- */
+@keyframes wobble-1 {
+  0%, 100% { transform: translateX(0); }
+  15% { transform: translateX(-4px) rotate(-4deg); }
+  30% { transform: translateX(2px) rotate(2deg); }
+  45% { transform: translateX(-1.3333333333333333px) rotate(-1.3333333333333333deg); }
+  60% { transform: translateX(1px) rotate(1deg); }
+}
+@keyframes swing-1 {
+  20% { transform: rotate(8deg); }
+  40% { transform: rotate(-8deg); }
+  60% { transform: rotate(4deg); }
+  80% { transform: rotate(-4deg); }
+  100% { transform: rotate(0); }
+}
+@keyframes wobble-2 {
+  0%, 100% { transform: translateX(0); }
+  15% { transform: translateX(-8px) rotate(-8deg); }
+  30% { transform: translateX(4px) rotate(4deg); }
+  45% { transform: translateX(-2.6666666666666665px) rotate(-2.6666666666666665deg); }
+  60% { transform: translateX(2px) rotate(2deg); }
+}
+@keyframes swing-2 {
+  20% { transform: rotate(16deg); }
+  40% { transform: rotate(-16deg); }
+  60% { transform: rotate(8deg); }
+  80% { transform: rotate(-8deg); }
+  100% { transform: rotate(0); }
+}
+@keyframes wobble-3 {
+  0%, 100% { transform: translateX(0); }
+  15% { transform: translateX(-12px) rotate(-12deg); }
+  30% { transform: translateX(6px) rotate(6deg); }
+  45% { transform: translateX(-4px) rotate(-4deg); }
+  60% { transform: translateX(3px) rotate(3deg); }
+}
+@keyframes swing-3 {
+  20% { transform: rotate(24deg); }
+  40% { transform: rotate(-24deg); }
+  60% { transform: rotate(12deg); }
+  80% { transform: rotate(-12deg); }
+  100% { transform: rotate(0); }
+}
+@keyframes tada-1 {
+  0% { transform: scale(1); }
+  10%, 20% { transform: scale(1.3) rotate(-3deg); }
+  30%, 50%, 70%, 90% { transform: scale(1.05) rotate(3deg); }
+  40%, 60%, 80% { transform: scale(1.05) rotate(-3deg); }
+  100% { transform: scale(1) rotate(0); }
+}
+@keyframes jello-1 {
+  0%, 100% { transform: skewX(0) skewY(0); }
+  30% { transform: skewX(-6deg) skewY(-3deg); }
+  60% { transform: skewX(4deg) skewY(2deg); }
+  90% { transform: skewX(-2deg) skewY(-1deg); }
+}
+@keyframes rubber-1 {
+  0% { transform: scale(1, 1); } 30% { transform: scale(1.25, 0.85); }
+  40% { transform: scale(0.90, 1.25); }
+  50% { transform: scale(1.45, 0.95); }
+  65% { transform: scale(1.20, 1.25); }
+  75% { transform: scale(1.25, 1.20); }
+  100% { transform: scale(1, 1); }
+}
+@keyframes tada-2 {
+  0% { transform: scale(1); }
+  10%, 20% { transform: scale(0.8500000000000001) rotate(-6deg); }
+  30%, 50%, 70%, 90% { transform: scale(1.1) rotate(6deg); }
+  40%, 60%, 80% { transform: scale(1.1) rotate(-6deg); }
+  100% { transform: scale(1) rotate(0); }
+}
+@keyframes jello-2 {
+  0%, 100% { transform: skewX(0) skewY(0); }
+  30% { transform: skewX(-12deg) skewY(-6deg); }
+  60% { transform: skewX(8deg) skewY(4deg); }
+  90% { transform: skewX(-4deg) skewY(-2deg); }
+}
+@keyframes rubber-2 {
+  0% { transform: scale(1, 1); } 30% { transform: scale(1.25, 0.47); }
+  40% { transform: scale(0.53, 1.25); }
+  50% { transform: scale(0.88, 0.53); }
+  65% { transform: scale(0.72, 0.73); }
+  75% { transform: scale(0.73, 0.72); }
+  100% { transform: scale(1, 1); }
+}
+
+/* ---- Keyframes: flash / blink / flicker ---- */
+@keyframes flash-1 {
+  0%, 50%, 100% { opacity: 0.90; }
+  25%, 75% { opacity: 0.75; }
+}
+@keyframes blink-1 {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+@keyframes flicker-1 {
+  0%, 100% { opacity: 1; } 25% { opacity: 0.8200000000000001; } 29% { opacity: 0.45; }
+  50% { opacity: 1; } 75% { opacity: 0.7; } 78% { opacity: 1; }
+}
+@keyframes flash-2 {
+  0%, 50%, 100% { opacity: 0.80; }
+  25%, 75% { opacity: 0.50; }
+}
+@keyframes blink-2 {
+  0%, 51% { opacity: 1; }
+  52%, 100% { opacity: 0; }
+}
+@keyframes flicker-2 {
+  0%, 100% { opacity: 1; } 50% { opacity: 0.74; } 54% { opacity: 0.4; }
+  100% { opacity: 1; } 150% { opacity: 0.65; } 153% { opacity: 1; }
+}
+@keyframes flash-3 {
+  0%, 50%, 100% { opacity: 0.70; }
+  25%, 75% { opacity: 0.25; }
+}
+@keyframes blink-3 {
+  0%, 52% { opacity: 1; }
+  53%, 100% { opacity: 0; }
+}
+@keyframes flicker-3 {
+  0%, 100% { opacity: 1; } 75% { opacity: 0.66; } 79% { opacity: 0.35; }
+  150% { opacity: 1; } 225% { opacity: 0.6; } 228% { opacity: 1; }
+}
+
+/* ---- Keyframes: ripple / orbit / radar / breathe / steam / wave ---- */
+@keyframes ripple-1 { from { transform: scale(0); opacity: 0.80; } to { transform: scale(3); opacity: 0; } }
+@keyframes orbit-1 { from { transform: rotate(0deg) translateX(38px) rotate(0deg); } to { transform: rotate(360deg) translateX(38px) rotate(-360deg); } }
+@keyframes radar-1 { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes breathe-1 { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.008); } }
+@keyframes steam-1 { 0% { transform: translateY(0) scaleX(1); opacity: 0.52; } 100% { transform: translateY(-28px) scaleX(1.5999999999999999); opacity: 0; } }
+@keyframes wave-1 { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 95% 50%; } }
+@keyframes ripple-2 { from { transform: scale(0); opacity: 0.70; } to { transform: scale(4); opacity: 0; } }
+@keyframes orbit-2 { from { transform: rotate(0deg) translateX(46px) rotate(0deg); } to { transform: rotate(360deg) translateX(46px) rotate(-360deg); } }
+@keyframes radar-2 { from { transform: rotate(0deg); } to { transform: rotate(720deg); } }
+@keyframes breathe-2 { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.016); } }
+@keyframes steam-2 { 0% { transform: translateY(0) scaleX(1); opacity: 0.44; } 100% { transform: translateY(-36px) scaleX(1.7999999999999998); opacity: 0; } }
+@keyframes wave-2 { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 90% 50%; } }
+@keyframes ripple-3 { from { transform: scale(0); opacity: 0.60; } to { transform: scale(5); opacity: 0; } }
+@keyframes orbit-3 { from { transform: rotate(0deg) translateX(54px) rotate(0deg); } to { transform: rotate(360deg) translateX(54px) rotate(-360deg); } }
+@keyframes radar-3 { from { transform: rotate(0deg); } to { transform: rotate(1080deg); } }
+@keyframes breathe-3 { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.024); } }
+@keyframes steam-3 { 0% { transform: translateY(0) scaleX(1); opacity: 0.36; } 100% { transform: translateY(-44px) scaleX(2); opacity: 0; } }
+@keyframes wave-3 { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 85% 50%; } }
+
+/* ---- Keyframes: glitch / hue ---- */
+@keyframes glitch-1 {
+  0%, 100% { transform: translate(0); clip-path: inset(0); }
+  20% { transform: translate(-1px, 1px); clip-path: inset(10% 0 60% 0); }
+  40% { transform: translate(1px, -1px); clip-path: inset(50% 0 20% 0); }
+  60% { transform: translate(-0.5px, 0); clip-path: inset(30% 0 40% 0); }
+  80% { transform: translate(0.5px, 0.5px); clip-path: inset(70% 0 5% 0); }
+}
+@keyframes glitch-2 {
+  0%, 100% { transform: translate(0); clip-path: inset(0); }
+  40% { transform: translate(-2px, 2px); clip-path: inset(10% 0 60% 0); }
+  80% { transform: translate(2px, -2px); clip-path: inset(50% 0 20% 0); }
+  120% { transform: translate(-1px, 0); clip-path: inset(30% 0 40% 0); }
+  160% { transform: translate(1px, 1px); clip-path: inset(70% 0 5% 0); }
+}
+@keyframes glitch-3 {
+  0%, 100% { transform: translate(0); clip-path: inset(0); }
+  60% { transform: translate(-3px, 3px); clip-path: inset(10% 0 60% 0); }
+  120% { transform: translate(3px, -3px); clip-path: inset(50% 0 20% 0); }
+  180% { transform: translate(-1.5px, 0); clip-path: inset(30% 0 40% 0); }
+  240% { transform: translate(1.5px, 1.5px); clip-path: inset(70% 0 5% 0); }
+}
+@keyframes glitch-4 {
+  0%, 100% { transform: translate(0); clip-path: inset(0); }
+  80% { transform: translate(-4px, 4px); clip-path: inset(10% 0 60% 0); }
+  160% { transform: translate(4px, -4px); clip-path: inset(50% 0 20% 0); }
+  240% { transform: translate(-2px, 0); clip-path: inset(30% 0 40% 0); }
+  320% { transform: translate(2px, 2px); clip-path: inset(70% 0 5% 0); }
+}
+@keyframes hue-1 { to { filter: hue-rotate(360deg); } }
+@keyframes hue-2 { to { filter: hue-rotate(720deg); } }
+
+/* ---- Keyframes: marquee ---- */
+@keyframes marquee-1 { from { transform: translateX(0); } to { transform: translateX(-100%); } }
+@keyframes marquee-2 { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes marquee-3 { from { transform: translateX(0); } to { transform: translateX(-33.333333333333336%); } }
